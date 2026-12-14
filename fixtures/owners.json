@@ -1,0 +1,136 @@
+{
+ "results": [
+  {
+   "id": "81234500",
+   "email": "dana.whitfield@ashgrove-pv.example",
+   "firstName": "Dana",
+   "lastName": "Whitfield",
+   "userId": 5120000,
+   "createdAt": "2024-06-14T15:57:15.152Z",
+   "updatedAt": "2026-10-22T16:12:10.069Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234517",
+   "email": "marcus.bell@ashgrove-pv.example",
+   "firstName": "Marcus",
+   "lastName": "Bell",
+   "userId": 5120001,
+   "createdAt": "2024-07-04T14:14:08.330Z",
+   "updatedAt": "2026-10-22T13:52:29.861Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234534",
+   "email": "rosa.delgado@ashgrove-pv.example",
+   "firstName": "Rosa",
+   "lastName": "Delgado",
+   "userId": 5120002,
+   "createdAt": "2024-07-24T15:39:42.099Z",
+   "updatedAt": "2026-10-22T17:50:10.880Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234551",
+   "email": "ken.albright@ashgrove-pv.example",
+   "firstName": "Ken",
+   "lastName": "Albright",
+   "userId": 5120003,
+   "createdAt": "2024-08-13T21:38:35.980Z",
+   "updatedAt": "2026-10-22T18:38:35.861Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234568",
+   "email": "tasha.monroe@ashgrove-pv.example",
+   "firstName": "Tasha",
+   "lastName": "Monroe",
+   "userId": 5120004,
+   "createdAt": "2024-09-02T17:25:58.478Z",
+   "updatedAt": "2026-10-22T22:37:37.108Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234585",
+   "email": "victor.hale@ashgrove-pv.example",
+   "firstName": "Victor",
+   "lastName": "Hale",
+   "userId": 5120005,
+   "createdAt": "2024-09-22T21:23:35.450Z",
+   "updatedAt": "2026-10-22T13:46:46.272Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234602",
+   "email": "grace.lindgren@ashgrove-pv.example",
+   "firstName": "Grace",
+   "lastName": "Lindgren",
+   "userId": 5120006,
+   "createdAt": "2024-10-12T17:55:11.910Z",
+   "updatedAt": "2026-10-22T19:02:25.636Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234619",
+   "email": "owen.pryor@ashgrove-pv.example",
+   "firstName": "Owen",
+   "lastName": "Pryor",
+   "userId": 5120007,
+   "createdAt": "2024-11-01T18:11:19.500Z",
+   "updatedAt": "2026-10-22T14:09:32.984Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234636",
+   "email": "nadia.farouk@ashgrove-pv.example",
+   "firstName": "Nadia",
+   "lastName": "Farouk",
+   "userId": 5120008,
+   "createdAt": "2024-11-21T19:40:59.330Z",
+   "updatedAt": "2026-10-22T19:55:11.215Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234653",
+   "email": "reid.bramwell@ashgrove-pv.example",
+   "firstName": "Reid",
+   "lastName": "Bramwell",
+   "userId": 5120009,
+   "createdAt": "2024-12-11T21:11:56.672Z",
+   "updatedAt": "2026-10-22T17:41:25.884Z",
+   "archived": false,
+   "teams": []
+  },
+  {
+   "id": "81234670",
+   "email": "hector.vance@ashgrove-pv.example",
+   "firstName": "Hector",
+   "lastName": "Vance",
+   "userId": 5120010,
+   "createdAt": "2024-12-31T19:54:14.903Z",
+   "updatedAt": "2026-10-22T21:37:08.550Z",
+   "archived": true,
+   "teams": []
+  },
+  {
+   "id": "81234687",
+   "email": "ivy.castellan@ashgrove-pv.example",
+   "firstName": "Ivy",
+   "lastName": "Castellan",
+   "userId": 5120011,
+   "createdAt": "2025-01-20T17:58:29.046Z",
+   "updatedAt": "2026-10-22T16:20:07.635Z",
+   "archived": true,
+   "teams": []
+  }
+ ]
+}

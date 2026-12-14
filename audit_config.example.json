@@ -1,0 +1,11 @@
+{
+  "required_properties": {
+    "contacts": ["email", "firstname", "lastname", "lifecyclestage", "jobtitle"],
+    "companies": ["name", "domain", "industry", "country", "state"]
+  },
+  "stale_days_by_stage": {
+    "contractsent": 10,
+    "61770101": 45
+  },
+  "points_per_percent": 4
+}

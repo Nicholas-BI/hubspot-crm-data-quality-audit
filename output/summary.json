@@ -1,0 +1,135 @@
+{
+  "portal_name": "Ashgrove Pump & Valve (fictional)",
+  "source": "mock API (local fixtures)",
+  "as_of": "2026-12-01",
+  "generated_at": "2026-12-14T21:41:24Z",
+  "api_calls": 15,
+  "overall_score": 86.5,
+  "grade": "B",
+  "categories": {
+    "Uniqueness": 90.5,
+    "Completeness": 86.8,
+    "Validity": 92.6,
+    "Relationships": 91.1,
+    "Timeliness": 64.7,
+    "Ownership": 89.2,
+    "Lifecycle": 85.4
+  },
+  "checks": {
+    "duplicate_contacts": {
+      "failed": 6,
+      "population": 521,
+      "score": 94.2
+    },
+    "duplicate_companies": {
+      "failed": 5,
+      "population": 208,
+      "score": 88.0
+    },
+    "contact_missing_required": {
+      "failed": 7,
+      "population": 521,
+      "score": 93.3
+    },
+    "company_missing_required": {
+      "failed": 9,
+      "population": 208,
+      "score": 78.4
+    },
+    "deal_missing_required": {
+      "failed": 6,
+      "population": 252,
+      "score": 88.1
+    },
+    "invalid_email": {
+      "failed": 4,
+      "population": 518,
+      "score": 96.1
+    },
+    "deal_invalid_stage": {
+      "failed": 2,
+      "population": 252,
+      "score": 96.0
+    },
+    "won_deal_zero_amount": {
+      "failed": 3,
+      "population": 114,
+      "score": 86.8
+    },
+    "deal_without_company": {
+      "failed": 5,
+      "population": 252,
+      "score": 90.1
+    },
+    "deal_without_contact": {
+      "failed": 4,
+      "population": 252,
+      "score": 92.1
+    },
+    "contact_without_company": {
+      "failed": 9,
+      "population": 521,
+      "score": 91.4
+    },
+    "company_without_contacts": {
+      "failed": 3,
+      "population": 208,
+      "score": 92.8
+    },
+    "stale_open_deal": {
+      "failed": 6,
+      "population": 78,
+      "score": 61.5
+    },
+    "open_deal_past_close_date": {
+      "failed": 5,
+      "population": 78,
+      "score": 67.9
+    },
+    "contact_no_owner": {
+      "failed": 5,
+      "population": 521,
+      "score": 95.2
+    },
+    "company_no_owner": {
+      "failed": 3,
+      "population": 208,
+      "score": 92.8
+    },
+    "open_deal_no_owner": {
+      "failed": 4,
+      "population": 78,
+      "score": 74.4
+    },
+    "inactive_owner": {
+      "failed": 9,
+      "population": 807,
+      "score": 94.4
+    },
+    "contact_company_owner_mismatch": {
+      "failed": 5,
+      "population": 487,
+      "score": 94.9
+    },
+    "won_deal_contact_not_customer": {
+      "failed": 5,
+      "population": 128,
+      "score": 80.5
+    },
+    "won_deal_company_not_customer": {
+      "failed": 3,
+      "population": 95,
+      "score": 84.2
+    },
+    "customer_without_won_deal": {
+      "failed": 3,
+      "population": 126,
+      "score": 88.1
+    },
+    "contact_ahead_of_company": {
+      "failed": 4,
+      "population": 382,
+      "score": 94.8
+    }
+  }
+}

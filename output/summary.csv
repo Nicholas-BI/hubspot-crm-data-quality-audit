@@ -1,0 +1,24 @@
+check_id,title,category,severity,population,failed,fail_rate,score,suggested_fix
+duplicate_contacts,Duplicate contacts,Uniqueness,medium,521,6,0.0115,94.2,"Merge each pair from the record page (Actions, then Merge), keeping the older record so its history and form submissions stay on the primary."
+duplicate_companies,Duplicate companies,Uniqueness,high,208,5,0.0240,88.0,"Merge, keeping the record with more deals and contacts. Make domain required when a company is created, since HubSpot only de-duplicates companies by domain."
+contact_missing_required,Contacts missing required properties,Completeness,medium,521,7,0.0134,93.3,"Make these properties required when contacts are created, then backfill the gaps with an import update or a workflow."
+company_missing_required,Companies missing required properties,Completeness,medium,208,9,0.0433,78.4,Require domain and industry on company creation and backfill from your ERP or an enrichment tool.
+deal_missing_required,Deals missing required properties,Completeness,high,252,6,0.0238,88.1,Use the pipeline's stage property requirements so amount and close date must be filled before a deal can move forward.
+invalid_email,Malformed email addresses,Validity,medium,518,4,0.0077,96.1,"Correct the address from the source (signature, ERP, the rep) or clear it."
+deal_invalid_stage,Deals in a stage outside their pipeline,Validity,high,252,2,0.0079,96.0,"Move each deal to the right stage of its pipeline, and fix the import map or integration that writes dealstage."
+won_deal_zero_amount,Closed-won deals with a $0 amount,Validity,high,114,3,0.0263,86.8,"Enter the amount that was won, from the order or invoice."
+deal_without_company,Deals with no company,Relationships,high,252,5,0.0198,90.1,Associate each deal with the buying company.
+deal_without_contact,Deals with no contact,Relationships,low,252,4,0.0159,92.1,Associate the buyer or decision maker.
+contact_without_company,Contacts with no company,Relationships,medium,521,9,0.0173,91.4,Associate by email domain; HubSpot can do this automatically for new contacts once company domains are clean.
+company_without_contacts,Companies with no contacts,Relationships,low,208,3,0.0144,92.8,"Add the right contacts, or archive the company if it isn't a real account."
+stale_open_deal,Open deals with no recent activity,Timeliness,high,78,6,0.0769,61.5,Ask the owner to log a next step or close the deal lost. A workflow can create a task when a deal goes quiet for too long.
+open_deal_past_close_date,Open deals past their close date,Timeliness,high,78,5,0.0641,67.9,Have the owner set a real close date or close the deal.
+contact_no_owner,Contacts with no owner,Ownership,medium,521,5,0.0096,95.2,"Assign owners in bulk from a filtered view, and use a rotation or territory workflow for new contacts."
+company_no_owner,Companies with no owner,Ownership,high,208,3,0.0144,92.8,Assign an account owner; most teams set this from territory or the ERP sales rep.
+open_deal_no_owner,Open deals with no owner,Ownership,high,78,4,0.0513,74.4,"Assign a deal owner, usually the company owner."
+inactive_owner,Records owned by a deactivated user,Ownership,high,807,9,0.0112,94.4,"Before deactivating a user, filter by owner and bulk-reassign their contacts, companies and open deals."
+contact_company_owner_mismatch,Contact owner differs from company owner,Ownership,low,487,5,0.0103,94.9,"Align the contact owner with the account owner, or document the exception."
+won_deal_contact_not_customer,Contacts on a won deal not marked Customer,Lifecycle,medium,128,5,0.0391,80.5,Turn on lifecycle stage sync in the deal pipeline's settings so a won deal sets its contacts to Customer.
+won_deal_company_not_customer,Companies with a won deal not marked Customer,Lifecycle,medium,95,3,0.0316,84.2,"Same fix as for contacts: lifecycle stage sync on deal close-won, then backfill these."
+customer_without_won_deal,Customers with no won deal,Lifecycle,low,126,3,0.0238,88.1,"Confirm against the ERP. If they really bought, add the won deal; if not, move them back."
+contact_ahead_of_company,Contacts further along than their company,Lifecycle,low,382,4,0.0105,94.8,Move the company forward if the contact is right; otherwise correct the contact.

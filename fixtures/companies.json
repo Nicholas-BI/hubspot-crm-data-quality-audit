@@ -1,0 +1,3956 @@
+{
+ "results": [
+  {
+   "id": "7000006",
+   "properties": {
+    "name": "Bluemark Mining",
+    "domain": "bluemark-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2025-09-06T14:20:45.481Z",
+    "hs_lastmodifieddate": "2026-10-25T14:28:15.261Z",
+    "hs_object_id": "7000006"
+   },
+   "createdAt": "2025-09-06T14:20:45.481Z",
+   "updatedAt": "2026-10-25T14:28:15.261Z",
+   "archived": false
+  },
+  {
+   "id": "7000010",
+   "properties": {
+    "name": "Unionland Brewing",
+    "domain": "unionland-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-08-12T17:06:11.638Z",
+    "hs_lastmodifieddate": "2026-11-17T14:31:58.023Z",
+    "hs_object_id": "7000010"
+   },
+   "createdAt": "2024-08-12T17:06:11.638Z",
+   "updatedAt": "2026-11-17T14:31:58.023Z",
+   "archived": false
+  },
+  {
+   "id": "7000016",
+   "properties": {
+    "name": "Harborhaven Utilities",
+    "domain": "harborhaven-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2024-09-11T18:42:30.866Z",
+    "hs_lastmodifieddate": "2026-10-25T20:21:47.914Z",
+    "hs_object_id": "7000016"
+   },
+   "createdAt": "2024-09-11T18:42:30.866Z",
+   "updatedAt": "2026-10-25T20:21:47.914Z",
+   "archived": false
+  },
+  {
+   "id": "7000021",
+   "properties": {
+    "name": "Valleybrook Foods Inc.",
+    "domain": "valleybrook-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-04-25T14:34:31.309Z",
+    "hs_lastmodifieddate": "2026-11-28T20:49:44.961Z",
+    "hs_object_id": "7000021"
+   },
+   "createdAt": "2024-04-25T14:34:31.309Z",
+   "updatedAt": "2026-11-28T20:49:44.961Z",
+   "archived": false
+  },
+  {
+   "id": "7000022",
+   "properties": {
+    "name": "Oldmark Brewing",
+    "domain": "oldmark-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-02-04T19:12:27.253Z",
+    "hs_lastmodifieddate": "2026-11-15T19:43:23.859Z",
+    "hs_object_id": "7000022"
+   },
+   "createdAt": "2025-02-04T19:12:27.253Z",
+   "updatedAt": "2026-11-15T19:43:23.859Z",
+   "archived": false
+  },
+  {
+   "id": "7000027",
+   "properties": {
+    "name": "Twinmark Water Works LLC",
+    "domain": "twinmark-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2024-04-14T14:14:23.835Z",
+    "hs_lastmodifieddate": "2026-10-11T13:16:01.537Z",
+    "hs_object_id": "7000027"
+   },
+   "createdAt": "2024-04-14T14:14:23.835Z",
+   "updatedAt": "2026-10-11T13:16:01.537Z",
+   "archived": false
+  },
+  {
+   "id": "7000032",
+   "properties": {
+    "name": "Pinegate Energy LLC",
+    "domain": "pinegate-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2025-07-01T20:03:52.082Z",
+    "hs_lastmodifieddate": "2026-10-07T16:46:26.108Z",
+    "hs_object_id": "7000032"
+   },
+   "createdAt": "2025-07-01T20:03:52.082Z",
+   "updatedAt": "2026-10-07T16:46:26.108Z",
+   "archived": false
+  },
+  {
+   "id": "7000041",
+   "properties": {
+    "name": "Highwood Mining Co.",
+    "domain": "highwood-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-08-30T19:36:17.418Z",
+    "hs_lastmodifieddate": "2026-11-02T22:34:36.395Z",
+    "hs_object_id": "7000041"
+   },
+   "createdAt": "2025-08-30T19:36:17.418Z",
+   "updatedAt": "2026-11-02T22:34:36.395Z",
+   "archived": false
+  },
+  {
+   "id": "7000043",
+   "properties": {
+    "name": "Greathaven Dairy Inc.",
+    "domain": "greathaven-dairy.example",
+    "industry": "DAIRY",
+    "city": "Toledo",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2026-03-26T21:00:22.499Z",
+    "hs_lastmodifieddate": "2026-10-19T17:34:07.543Z",
+    "hs_object_id": "7000043"
+   },
+   "createdAt": "2026-03-26T21:00:22.499Z",
+   "updatedAt": "2026-10-19T17:34:07.543Z",
+   "archived": false
+  },
+  {
+   "id": "7000047",
+   "properties": {
+    "name": "Eagleland Treatment",
+    "domain": "eagleland-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2024-12-17T18:11:59.143Z",
+    "hs_lastmodifieddate": "2026-11-23T14:06:34.604Z",
+    "hs_object_id": "7000047"
+   },
+   "createdAt": "2024-12-17T18:11:59.143Z",
+   "updatedAt": "2026-11-23T14:06:34.604Z",
+   "archived": false
+  },
+  {
+   "id": "7000056",
+   "properties": {
+    "name": "Pioneerstone Fabrication Corp.",
+    "domain": "pioneerstone-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2025-03-26T17:53:09.972Z",
+    "hs_lastmodifieddate": "2026-11-10T21:22:23.364Z",
+    "hs_object_id": "7000056"
+   },
+   "createdAt": "2025-03-26T17:53:09.972Z",
+   "updatedAt": "2026-11-10T21:22:23.364Z",
+   "archived": false
+  },
+  {
+   "id": "7000060",
+   "properties": {
+    "name": "Redfield Refining",
+    "domain": "redfield-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-07-24T14:10:58.856Z",
+    "hs_lastmodifieddate": "2026-10-04T19:51:45.144Z",
+    "hs_object_id": "7000060"
+   },
+   "createdAt": "2025-07-24T14:10:58.856Z",
+   "updatedAt": "2026-10-04T19:51:45.144Z",
+   "archived": false
+  },
+  {
+   "id": "7000063",
+   "properties": {
+    "name": "Harborgate Chemical Corp.",
+    "domain": "harborgate-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2025-11-24T22:35:41.588Z",
+    "hs_lastmodifieddate": "2026-10-12T17:10:36.757Z",
+    "hs_object_id": "7000063"
+   },
+   "createdAt": "2025-11-24T22:35:41.588Z",
+   "updatedAt": "2026-10-12T17:10:36.757Z",
+   "archived": false
+  },
+  {
+   "id": "7000065",
+   "properties": {
+    "name": "Clearland Coatings",
+    "domain": "clearland-coatings.example",
+    "industry": "CHEMICALS",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2026-06-05T13:03:12.914Z",
+    "hs_lastmodifieddate": "2026-11-10T15:08:22.603Z",
+    "hs_object_id": "7000065"
+   },
+   "createdAt": "2026-06-05T13:03:12.914Z",
+   "updatedAt": "2026-11-10T15:08:22.603Z",
+   "archived": false
+  },
+  {
+   "id": "7000066",
+   "properties": {
+    "name": "Twingate Water Works",
+    "domain": "twingate-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2024-11-10T17:17:11.777Z",
+    "hs_lastmodifieddate": "2026-11-22T18:17:38.933Z",
+    "hs_object_id": "7000066"
+   },
+   "createdAt": "2024-11-10T17:17:11.777Z",
+   "updatedAt": "2026-11-22T18:17:38.933Z",
+   "archived": false
+  },
+  {
+   "id": "7000070",
+   "properties": {
+    "name": "Libertyridge Foods LLC",
+    "domain": "libertyridge-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2025-11-03T16:43:08.571Z",
+    "hs_lastmodifieddate": "2026-10-21T22:54:24.315Z",
+    "hs_object_id": "7000070"
+   },
+   "createdAt": "2025-11-03T16:43:08.571Z",
+   "updatedAt": "2026-10-21T22:54:24.315Z",
+   "archived": false
+  },
+  {
+   "id": "7000077",
+   "properties": {
+    "name": "Frontierview Dairy",
+    "domain": "frontierview-dairy.example",
+    "industry": "DAIRY",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2025-09-07T20:52:28.520Z",
+    "hs_lastmodifieddate": "2026-10-23T21:03:27.888Z",
+    "hs_object_id": "7000077"
+   },
+   "createdAt": "2025-09-07T20:52:28.520Z",
+   "updatedAt": "2026-10-23T21:03:27.888Z",
+   "archived": false
+  },
+  {
+   "id": "7000085",
+   "properties": {
+    "name": "Stoneland Plastics",
+    "domain": "stoneland-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2026-03-07T15:38:20.178Z",
+    "hs_lastmodifieddate": "2026-10-05T18:55:55.660Z",
+    "hs_object_id": "7000085"
+   },
+   "createdAt": "2026-03-07T15:38:20.178Z",
+   "updatedAt": "2026-10-05T18:55:55.660Z",
+   "archived": false
+  },
+  {
+   "id": "7000087",
+   "properties": {
+    "name": "Libertymark Foods",
+    "domain": "libertymark-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-08-31T19:30:11.124Z",
+    "hs_lastmodifieddate": "2026-11-18T13:23:21.718Z",
+    "hs_object_id": "7000087"
+   },
+   "createdAt": "2025-08-31T19:30:11.124Z",
+   "updatedAt": "2026-11-18T13:23:21.718Z",
+   "archived": false
+  },
+  {
+   "id": "7000095",
+   "properties": {
+    "name": "Greatgate Treatment",
+    "domain": "greatgate-treatment.example",
+    "industry": null,
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2024-04-14T20:32:13.902Z",
+    "hs_lastmodifieddate": "2026-10-25T22:08:45.750Z",
+    "hs_object_id": "7000095"
+   },
+   "createdAt": "2024-04-14T20:32:13.902Z",
+   "updatedAt": "2026-10-25T22:08:45.750Z",
+   "archived": false
+  },
+  {
+   "id": "7000099",
+   "properties": {
+    "name": "Prairiebrook Utilities",
+    "domain": "prairiebrook-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2025-03-18T16:53:39.658Z",
+    "hs_lastmodifieddate": "2026-11-21T18:06:15.701Z",
+    "hs_object_id": "7000099"
+   },
+   "createdAt": "2025-03-18T16:53:39.658Z",
+   "updatedAt": "2026-11-21T18:06:15.701Z",
+   "archived": false
+  },
+  {
+   "id": "7000100",
+   "properties": {
+    "name": "Valleyfield Utilities Corp.",
+    "domain": "valleyfield-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2024-07-18T15:47:48.275Z",
+    "hs_lastmodifieddate": "2026-11-01T16:27:16.509Z",
+    "hs_object_id": "7000100"
+   },
+   "createdAt": "2024-07-18T15:47:48.275Z",
+   "updatedAt": "2026-11-01T16:27:16.509Z",
+   "archived": false
+  },
+  {
+   "id": "7000106",
+   "properties": {
+    "name": "Keystonebrook Foods",
+    "domain": "keystonebrook-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Toledo",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-04-08T13:26:15.143Z",
+    "hs_lastmodifieddate": "2026-11-08T17:15:53.414Z",
+    "hs_object_id": "7000106"
+   },
+   "createdAt": "2025-04-08T13:26:15.143Z",
+   "updatedAt": "2026-11-08T17:15:53.414Z",
+   "archived": false
+  },
+  {
+   "id": "7000113",
+   "properties": {
+    "name": "Redpoint Treatment Co.",
+    "domain": "redpoint-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2025-02-12T20:59:05.731Z",
+    "hs_lastmodifieddate": "2026-11-28T21:53:04.215Z",
+    "hs_object_id": "7000113"
+   },
+   "createdAt": "2025-02-12T20:59:05.731Z",
+   "updatedAt": "2026-11-28T21:53:04.215Z",
+   "archived": false
+  },
+  {
+   "id": "7000120",
+   "properties": {
+    "name": "Libertyview Paper Mill",
+    "domain": "libertyview-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2024-04-01T18:39:37.854Z",
+    "hs_lastmodifieddate": "2026-11-24T17:40:49.763Z",
+    "hs_object_id": "7000120"
+   },
+   "createdAt": "2024-04-01T18:39:37.854Z",
+   "updatedAt": "2026-11-24T17:40:49.763Z",
+   "archived": false
+  },
+  {
+   "id": "7000124",
+   "properties": {
+    "name": "Cedarview Foods",
+    "domain": "cedarview-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-10-07T21:37:54.317Z",
+    "hs_lastmodifieddate": "2026-10-03T17:16:45.557Z",
+    "hs_object_id": "7000124"
+   },
+   "createdAt": "2024-10-07T21:37:54.317Z",
+   "updatedAt": "2026-10-03T17:16:45.557Z",
+   "archived": false
+  },
+  {
+   "id": "7000128",
+   "properties": {
+    "name": "Twinstone Utilities Inc.",
+    "domain": "twinstone-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2026-05-23T15:28:26.401Z",
+    "hs_lastmodifieddate": "2026-10-14T18:01:25.941Z",
+    "hs_object_id": "7000128"
+   },
+   "createdAt": "2026-05-23T15:28:26.401Z",
+   "updatedAt": "2026-10-14T18:01:25.941Z",
+   "archived": false
+  },
+  {
+   "id": "7000137",
+   "properties": {
+    "name": "Prairiefield Foods",
+    "domain": "prairiefield-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2026-07-02T15:15:04.973Z",
+    "hs_lastmodifieddate": "2026-11-04T19:49:18.847Z",
+    "hs_object_id": "7000137"
+   },
+   "createdAt": "2026-07-02T15:15:04.973Z",
+   "updatedAt": "2026-11-04T19:49:18.847Z",
+   "archived": false
+  },
+  {
+   "id": "7000146",
+   "properties": {
+    "name": "Granitefield Treatment",
+    "domain": "granitefield-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-12-05T19:31:42.497Z",
+    "hs_lastmodifieddate": "2026-11-21T15:24:59.953Z",
+    "hs_object_id": "7000146"
+   },
+   "createdAt": "2025-12-05T19:31:42.497Z",
+   "updatedAt": "2026-11-21T15:24:59.953Z",
+   "archived": false
+  },
+  {
+   "id": "7000151",
+   "properties": {
+    "name": "Pioneerdale Energy Corp.",
+    "domain": "pioneerdale-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-04-04T15:46:15.614Z",
+    "hs_lastmodifieddate": "2026-10-02T20:41:35.813Z",
+    "hs_object_id": "7000151"
+   },
+   "createdAt": "2025-04-04T15:46:15.614Z",
+   "updatedAt": "2026-10-02T20:41:35.813Z",
+   "archived": false
+  },
+  {
+   "id": "7000156",
+   "properties": {
+    "name": "Clearstone Processing LLC",
+    "domain": "clearstone-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-08-23T18:07:29.950Z",
+    "hs_lastmodifieddate": "2026-11-25T14:13:51.894Z",
+    "hs_object_id": "7000156"
+   },
+   "createdAt": "2025-08-23T18:07:29.950Z",
+   "updatedAt": "2026-11-25T14:13:51.894Z",
+   "archived": false
+  },
+  {
+   "id": "7000162",
+   "properties": {
+    "name": "Lakepoint Refining Inc.",
+    "domain": null,
+    "industry": "OIL_ENERGY",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2024-08-17T21:28:36.289Z",
+    "hs_lastmodifieddate": "2026-11-20T19:47:27.897Z",
+    "hs_object_id": "7000162"
+   },
+   "createdAt": "2024-08-17T21:28:36.289Z",
+   "updatedAt": "2026-11-20T19:47:27.897Z",
+   "archived": false
+  },
+  {
+   "id": "7000168",
+   "properties": {
+    "name": "Redland Utilities LLC",
+    "domain": "redland-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234670",
+    "createdate": "2025-03-10T19:55:52.686Z",
+    "hs_lastmodifieddate": "2026-11-06T20:28:54.249Z",
+    "hs_object_id": "7000168"
+   },
+   "createdAt": "2025-03-10T19:55:52.686Z",
+   "updatedAt": "2026-11-06T20:28:54.249Z",
+   "archived": false
+  },
+  {
+   "id": "7000173",
+   "properties": {
+    "name": "Rivermark Plastics",
+    "domain": "rivermark-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-06-13T14:05:57.577Z",
+    "hs_lastmodifieddate": "2026-11-02T17:12:07.639Z",
+    "hs_object_id": "7000173"
+   },
+   "createdAt": "2025-06-13T14:05:57.577Z",
+   "updatedAt": "2026-11-02T17:12:07.639Z",
+   "archived": false
+  },
+  {
+   "id": "7000175",
+   "properties": {
+    "name": "Frontierwood Coatings",
+    "domain": "frontierwood-coatings.example",
+    "industry": "CHEMICALS",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2026-07-07T21:22:43.677Z",
+    "hs_lastmodifieddate": "2026-10-04T20:25:25.565Z",
+    "hs_object_id": "7000175"
+   },
+   "createdAt": "2026-07-07T21:22:43.677Z",
+   "updatedAt": "2026-10-04T20:25:25.565Z",
+   "archived": false
+  },
+  {
+   "id": "7000183",
+   "properties": {
+    "name": "Maplehaven Water Works",
+    "domain": "maplehaven-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2024-07-22T18:45:58.378Z",
+    "hs_lastmodifieddate": "2026-10-11T19:11:04.231Z",
+    "hs_object_id": "7000183"
+   },
+   "createdAt": "2024-07-22T18:45:58.378Z",
+   "updatedAt": "2026-10-11T19:11:04.231Z",
+   "archived": false
+  },
+  {
+   "id": "7000191",
+   "properties": {
+    "name": "Maplepoint Refining LLC",
+    "domain": "maplepoint-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-08-10T13:56:30.617Z",
+    "hs_lastmodifieddate": "2026-10-09T13:20:34.446Z",
+    "hs_object_id": "7000191"
+   },
+   "createdAt": "2024-08-10T13:56:30.617Z",
+   "updatedAt": "2026-10-09T13:20:34.446Z",
+   "archived": false
+  },
+  {
+   "id": "7000195",
+   "properties": {
+    "name": "Highstone Paper Mill LLC",
+    "domain": "highstone-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2024-04-28T13:40:48.980Z",
+    "hs_lastmodifieddate": "2026-11-18T15:40:07.408Z",
+    "hs_object_id": "7000195"
+   },
+   "createdAt": "2024-04-28T13:40:48.980Z",
+   "updatedAt": "2026-11-18T15:40:07.408Z",
+   "archived": false
+  },
+  {
+   "id": "7000199",
+   "properties": {
+    "name": "Copperpoint Brewing",
+    "domain": "copperpoint-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2024-08-07T21:48:20.105Z",
+    "hs_lastmodifieddate": "2026-11-02T18:56:45.021Z",
+    "hs_object_id": "7000199"
+   },
+   "createdAt": "2024-08-07T21:48:20.105Z",
+   "updatedAt": "2026-11-02T18:56:45.021Z",
+   "archived": false
+  },
+  {
+   "id": "7000202",
+   "properties": {
+    "name": "Libertyfield Foods Corp.",
+    "domain": "libertyfield-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Toledo",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-12-11T17:51:34.345Z",
+    "hs_lastmodifieddate": "2026-11-18T15:08:27.259Z",
+    "hs_object_id": "7000202"
+   },
+   "createdAt": "2024-12-11T17:51:34.345Z",
+   "updatedAt": "2026-11-18T15:08:27.259Z",
+   "archived": false
+  },
+  {
+   "id": "7000211",
+   "properties": {
+    "name": "Bluewood Processing Inc.",
+    "domain": "bluewood-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-02-24T22:02:41.412Z",
+    "hs_lastmodifieddate": "2026-10-19T18:53:54.510Z",
+    "hs_object_id": "7000211"
+   },
+   "createdAt": "2025-02-24T22:02:41.412Z",
+   "updatedAt": "2026-10-19T18:53:54.510Z",
+   "archived": false
+  },
+  {
+   "id": "7000214",
+   "properties": {
+    "name": "Maplewood Coatings Inc.",
+    "domain": "maplewood-coatings.example",
+    "industry": "CHEMICALS",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-03-14T17:21:11.524Z",
+    "hs_lastmodifieddate": "2026-11-23T15:14:26.822Z",
+    "hs_object_id": "7000214"
+   },
+   "createdAt": "2024-03-14T17:21:11.524Z",
+   "updatedAt": "2026-11-23T15:14:26.822Z",
+   "archived": false
+  },
+  {
+   "id": "7000216",
+   "properties": {
+    "name": "Greatstone Dairy",
+    "domain": "greatstone-dairy.example",
+    "industry": "DAIRY",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2026-03-22T16:26:48.800Z",
+    "hs_lastmodifieddate": "2026-11-01T16:40:30.850Z",
+    "hs_object_id": "7000216"
+   },
+   "createdAt": "2026-03-22T16:26:48.800Z",
+   "updatedAt": "2026-11-01T16:40:30.850Z",
+   "archived": false
+  },
+  {
+   "id": "7000225",
+   "properties": {
+    "name": "Stonehaven Processing Inc.",
+    "domain": "stonehaven-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2025-01-02T15:54:02.984Z",
+    "hs_lastmodifieddate": "2026-11-26T22:18:30.168Z",
+    "hs_object_id": "7000225"
+   },
+   "createdAt": "2025-01-02T15:54:02.984Z",
+   "updatedAt": "2026-11-26T22:18:30.168Z",
+   "archived": false
+  },
+  {
+   "id": "7000232",
+   "properties": {
+    "name": "Pioneerpoint Water Works Inc.",
+    "domain": "pioneerpoint-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2024-09-22T13:24:18.821Z",
+    "hs_lastmodifieddate": "2026-11-24T22:08:54.033Z",
+    "hs_object_id": "7000232"
+   },
+   "createdAt": "2024-09-22T13:24:18.821Z",
+   "updatedAt": "2026-11-24T22:08:54.033Z",
+   "archived": false
+  },
+  {
+   "id": "7000238",
+   "properties": {
+    "name": "Brightbrook Processing",
+    "domain": "brightbrook-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2026-07-01T14:02:41.409Z",
+    "hs_lastmodifieddate": "2026-11-19T14:59:53.971Z",
+    "hs_object_id": "7000238"
+   },
+   "createdAt": "2026-07-01T14:02:41.409Z",
+   "updatedAt": "2026-11-19T14:59:53.971Z",
+   "archived": false
+  },
+  {
+   "id": "7000244",
+   "properties": {
+    "name": "Northbrook Processing Corp.",
+    "domain": "northbrook-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2026-06-09T15:09:13.802Z",
+    "hs_lastmodifieddate": "2026-10-20T21:23:25.356Z",
+    "hs_object_id": "7000244"
+   },
+   "createdAt": "2026-06-09T15:09:13.802Z",
+   "updatedAt": "2026-10-20T21:23:25.356Z",
+   "archived": false
+  },
+  {
+   "id": "7000252",
+   "properties": {
+    "name": "Cedarridge Refining",
+    "domain": "cedarridge-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2026-07-31T19:33:38.874Z",
+    "hs_lastmodifieddate": "2026-10-20T16:18:18.563Z",
+    "hs_object_id": "7000252"
+   },
+   "createdAt": "2026-07-31T19:33:38.874Z",
+   "updatedAt": "2026-10-20T16:18:18.563Z",
+   "archived": false
+  },
+  {
+   "id": "7000261",
+   "properties": {
+    "name": "Prairiedale Foods Co.",
+    "domain": "prairiedale-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2025-07-23T14:49:15.474Z",
+    "hs_lastmodifieddate": "2026-10-08T16:50:48.998Z",
+    "hs_object_id": "7000261"
+   },
+   "createdAt": "2025-07-23T14:49:15.474Z",
+   "updatedAt": "2026-10-08T16:50:48.998Z",
+   "archived": false
+  },
+  {
+   "id": "7000266",
+   "properties": {
+    "name": "Graniteridge Processing Corp.",
+    "domain": "graniteridge-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2025-09-19T15:55:28.792Z",
+    "hs_lastmodifieddate": "2026-10-30T15:13:01.914Z",
+    "hs_object_id": "7000266"
+   },
+   "createdAt": "2025-09-19T15:55:28.792Z",
+   "updatedAt": "2026-10-30T15:13:01.914Z",
+   "archived": false
+  },
+  {
+   "id": "7000272",
+   "properties": {
+    "name": "Clearview Foods LLC",
+    "domain": "clearview-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-05-29T22:36:09.152Z",
+    "hs_lastmodifieddate": "2026-11-05T18:33:31.031Z",
+    "hs_object_id": "7000272"
+   },
+   "createdAt": "2025-05-29T22:36:09.152Z",
+   "updatedAt": "2026-11-05T18:33:31.031Z",
+   "archived": false
+  },
+  {
+   "id": "7000276",
+   "properties": {
+    "name": "Silvergate Treatment",
+    "domain": "silvergate-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-08-23T16:34:36.818Z",
+    "hs_lastmodifieddate": "2026-11-23T20:17:04.826Z",
+    "hs_object_id": "7000276"
+   },
+   "createdAt": "2025-08-23T16:34:36.818Z",
+   "updatedAt": "2026-11-23T20:17:04.826Z",
+   "archived": false
+  },
+  {
+   "id": "7000282",
+   "properties": {
+    "name": "Highmark Processing Corp.",
+    "domain": "highmark-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-10-07T18:24:29.066Z",
+    "hs_lastmodifieddate": "2026-11-28T20:56:15.088Z",
+    "hs_object_id": "7000282"
+   },
+   "createdAt": "2025-10-07T18:24:29.066Z",
+   "updatedAt": "2026-11-28T20:56:15.088Z",
+   "archived": false
+  },
+  {
+   "id": "7000289",
+   "properties": {
+    "name": "Harborfield Treatment",
+    "domain": "harborfield-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2026-05-11T22:10:39.502Z",
+    "hs_lastmodifieddate": "2026-10-27T19:54:04.225Z",
+    "hs_object_id": "7000289"
+   },
+   "createdAt": "2026-05-11T22:10:39.502Z",
+   "updatedAt": "2026-10-27T19:54:04.225Z",
+   "archived": false
+  },
+  {
+   "id": "7000296",
+   "properties": {
+    "name": "Libertygate Chemical",
+    "domain": "libertygate-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2026-02-14T15:00:30.283Z",
+    "hs_lastmodifieddate": "2026-10-26T14:09:25.574Z",
+    "hs_object_id": "7000296"
+   },
+   "createdAt": "2026-02-14T15:00:30.283Z",
+   "updatedAt": "2026-10-26T14:09:25.574Z",
+   "archived": false
+  },
+  {
+   "id": "7000300",
+   "properties": {
+    "name": "Irongate Water Works",
+    "domain": "irongate-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2026-01-29T20:03:01.862Z",
+    "hs_lastmodifieddate": "2026-11-14T15:54:28.649Z",
+    "hs_object_id": "7000300"
+   },
+   "createdAt": "2026-01-29T20:03:01.862Z",
+   "updatedAt": "2026-11-14T15:54:28.649Z",
+   "archived": false
+  },
+  {
+   "id": "7000305",
+   "properties": {
+    "name": "Eagleridge Paper Mill",
+    "domain": "eagleridge-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-08-31T13:15:40.404Z",
+    "hs_lastmodifieddate": "2026-11-16T17:04:16.568Z",
+    "hs_object_id": "7000305"
+   },
+   "createdAt": "2024-08-31T13:15:40.404Z",
+   "updatedAt": "2026-11-16T17:04:16.568Z",
+   "archived": false
+  },
+  {
+   "id": "7000307",
+   "properties": {
+    "name": "Granitemark Processing",
+    "domain": "granitemark-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2024-07-01T15:25:53.240Z",
+    "hs_lastmodifieddate": "2026-11-20T21:32:02.776Z",
+    "hs_object_id": "7000307"
+   },
+   "createdAt": "2024-07-01T15:25:53.240Z",
+   "updatedAt": "2026-11-20T21:32:02.776Z",
+   "archived": false
+  },
+  {
+   "id": "7000314",
+   "properties": {
+    "name": "Eaglestone Mining Corp.",
+    "domain": "eaglestone-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-03-13T14:20:31.136Z",
+    "hs_lastmodifieddate": "2026-10-31T16:47:03.490Z",
+    "hs_object_id": "7000314"
+   },
+   "createdAt": "2024-03-13T14:20:31.136Z",
+   "updatedAt": "2026-10-31T16:47:03.490Z",
+   "archived": false
+  },
+  {
+   "id": "7000317",
+   "properties": {
+    "name": "Stonemark Treatment",
+    "domain": "stonemark-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2025-11-04T20:47:55.407Z",
+    "hs_lastmodifieddate": "2026-11-08T14:34:09.966Z",
+    "hs_object_id": "7000317"
+   },
+   "createdAt": "2025-11-04T20:47:55.407Z",
+   "updatedAt": "2026-11-08T14:34:09.966Z",
+   "archived": false
+  },
+  {
+   "id": "7000321",
+   "properties": {
+    "name": "Harborridge Brewing Inc.",
+    "domain": "harborridge-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2025-08-08T18:36:41.968Z",
+    "hs_lastmodifieddate": "2026-10-21T18:13:40.112Z",
+    "hs_object_id": "7000321"
+   },
+   "createdAt": "2025-08-08T18:36:41.968Z",
+   "updatedAt": "2026-10-21T18:13:40.112Z",
+   "archived": false
+  },
+  {
+   "id": "7000330",
+   "properties": {
+    "name": "Harborbrook Foods Co.",
+    "domain": "harborbrook-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2025-03-23T18:24:14.746Z",
+    "hs_lastmodifieddate": "2026-10-30T13:25:51.972Z",
+    "hs_object_id": "7000330"
+   },
+   "createdAt": "2025-03-23T18:24:14.746Z",
+   "updatedAt": "2026-10-30T13:25:51.972Z",
+   "archived": false
+  },
+  {
+   "id": "7000332",
+   "properties": {
+    "name": "Summitgate Refining Corp.",
+    "domain": "summitgate-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2025-10-09T19:14:23.824Z",
+    "hs_lastmodifieddate": "2026-10-21T16:25:06.249Z",
+    "hs_object_id": "7000332"
+   },
+   "createdAt": "2025-10-09T19:14:23.824Z",
+   "updatedAt": "2026-10-21T16:25:06.249Z",
+   "archived": false
+  },
+  {
+   "id": "7000333",
+   "properties": {
+    "name": "Granitehaven Plastics Co.",
+    "domain": "granitehaven-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-07-27T18:02:37.999Z",
+    "hs_lastmodifieddate": "2026-11-25T13:47:02.427Z",
+    "hs_object_id": "7000333"
+   },
+   "createdAt": "2025-07-27T18:02:37.999Z",
+   "updatedAt": "2026-11-25T13:47:02.427Z",
+   "archived": false
+  },
+  {
+   "id": "7000335",
+   "properties": {
+    "name": "Greatbrook Water Works Corp.",
+    "domain": "greatbrook-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2026-01-03T13:37:12.973Z",
+    "hs_lastmodifieddate": "2026-10-07T20:22:38.299Z",
+    "hs_object_id": "7000335"
+   },
+   "createdAt": "2026-01-03T13:37:12.973Z",
+   "updatedAt": "2026-10-07T20:22:38.299Z",
+   "archived": false
+  },
+  {
+   "id": "7000342",
+   "properties": {
+    "name": "Northridge Utilities",
+    "domain": "northridge-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-08-09T22:03:58.617Z",
+    "hs_lastmodifieddate": "2026-10-04T16:37:58.499Z",
+    "hs_object_id": "7000342"
+   },
+   "createdAt": "2025-08-09T22:03:58.617Z",
+   "updatedAt": "2026-10-04T16:37:58.499Z",
+   "archived": false
+  },
+  {
+   "id": "7000349",
+   "properties": {
+    "name": "Summitfield Mining",
+    "domain": "summitfield-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2024-09-12T14:46:44.568Z",
+    "hs_lastmodifieddate": "2026-10-29T20:49:50.024Z",
+    "hs_object_id": "7000349"
+   },
+   "createdAt": "2024-09-12T14:46:44.568Z",
+   "updatedAt": "2026-10-29T20:49:50.024Z",
+   "archived": false
+  },
+  {
+   "id": "7000350",
+   "properties": {
+    "name": "Oldgate Processing Corp.",
+    "domain": "oldgate-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2025-12-04T14:56:53.208Z",
+    "hs_lastmodifieddate": "2026-11-05T21:58:09.335Z",
+    "hs_object_id": "7000350"
+   },
+   "createdAt": "2025-12-04T14:56:53.208Z",
+   "updatedAt": "2026-11-05T21:58:09.335Z",
+   "archived": false
+  },
+  {
+   "id": "7000357",
+   "properties": {
+    "name": "Keystonefield Chemical",
+    "domain": "keystonefield-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2024-05-02T14:00:07.311Z",
+    "hs_lastmodifieddate": "2026-10-14T13:36:23.831Z",
+    "hs_object_id": "7000357"
+   },
+   "createdAt": "2024-05-02T14:00:07.311Z",
+   "updatedAt": "2026-10-14T13:36:23.831Z",
+   "archived": false
+  },
+  {
+   "id": "7000365",
+   "properties": {
+    "name": "Keystonemark Utilities",
+    "domain": "keystonemark-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2025-03-10T21:26:38.089Z",
+    "hs_lastmodifieddate": "2026-11-11T18:35:13.491Z",
+    "hs_object_id": "7000365"
+   },
+   "createdAt": "2025-03-10T21:26:38.089Z",
+   "updatedAt": "2026-11-11T18:35:13.491Z",
+   "archived": false
+  },
+  {
+   "id": "7000371",
+   "properties": {
+    "name": "Oldbrook Foods Corp.",
+    "domain": "oldbrook-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-11-27T17:21:10.864Z",
+    "hs_lastmodifieddate": "2026-11-15T22:59:44.408Z",
+    "hs_object_id": "7000371"
+   },
+   "createdAt": "2025-11-27T17:21:10.864Z",
+   "updatedAt": "2026-11-15T22:59:44.408Z",
+   "archived": false
+  },
+  {
+   "id": "7000372",
+   "properties": {
+    "name": "Cleardale Chemical",
+    "domain": "cleardale-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2024-06-18T22:32:46.781Z",
+    "hs_lastmodifieddate": "2026-10-02T21:26:44.698Z",
+    "hs_object_id": "7000372"
+   },
+   "createdAt": "2024-06-18T22:32:46.781Z",
+   "updatedAt": "2026-10-02T21:26:44.698Z",
+   "archived": false
+  },
+  {
+   "id": "7000378",
+   "properties": {
+    "name": "Bluefield Fabrication LLC",
+    "domain": "bluefield-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2024-10-25T18:51:06.629Z",
+    "hs_lastmodifieddate": "2026-10-25T22:07:54.059Z",
+    "hs_object_id": "7000378"
+   },
+   "createdAt": "2024-10-25T18:51:06.629Z",
+   "updatedAt": "2026-10-25T22:07:54.059Z",
+   "archived": false
+  },
+  {
+   "id": "7000383",
+   "properties": {
+    "name": "Lakeridge Brewing",
+    "domain": "lakeridge-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2026-03-29T19:30:34.807Z",
+    "hs_lastmodifieddate": "2026-11-28T18:25:52.132Z",
+    "hs_object_id": "7000383"
+   },
+   "createdAt": "2026-03-29T19:30:34.807Z",
+   "updatedAt": "2026-11-28T18:25:52.132Z",
+   "archived": false
+  },
+  {
+   "id": "7000384",
+   "properties": {
+    "name": "Pioneerview Paper Mill LLC",
+    "domain": "pioneerview-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2026-01-04T13:41:57.139Z",
+    "hs_lastmodifieddate": "2026-10-25T22:54:59.628Z",
+    "hs_object_id": "7000384"
+   },
+   "createdAt": "2026-01-04T13:41:57.139Z",
+   "updatedAt": "2026-10-25T22:54:59.628Z",
+   "archived": false
+  },
+  {
+   "id": "7000386",
+   "properties": {
+    "name": "Frontierdale Energy LLC",
+    "domain": "frontierdale-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2025-02-17T16:29:15.080Z",
+    "hs_lastmodifieddate": "2026-11-03T21:24:53.902Z",
+    "hs_object_id": "7000386"
+   },
+   "createdAt": "2025-02-17T16:29:15.080Z",
+   "updatedAt": "2026-11-03T21:24:53.902Z",
+   "archived": false
+  },
+  {
+   "id": "7000394",
+   "properties": {
+    "name": "Eagleview Dairy",
+    "domain": "eagleview-dairy.example",
+    "industry": "DAIRY",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2024-06-09T14:58:24.559Z",
+    "hs_lastmodifieddate": "2026-11-20T14:47:16.220Z",
+    "hs_object_id": "7000394"
+   },
+   "createdAt": "2024-06-09T14:58:24.559Z",
+   "updatedAt": "2026-11-20T14:47:16.220Z",
+   "archived": false
+  },
+  {
+   "id": "7000403",
+   "properties": {
+    "name": "Brightpoint Brewing",
+    "domain": "brightpoint-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2026-04-24T14:48:20.755Z",
+    "hs_lastmodifieddate": "2026-11-12T14:02:41.415Z",
+    "hs_object_id": "7000403"
+   },
+   "createdAt": "2026-04-24T14:48:20.755Z",
+   "updatedAt": "2026-11-12T14:02:41.415Z",
+   "archived": false
+  },
+  {
+   "id": "7000408",
+   "properties": {
+    "name": "Oldhaven Processing",
+    "domain": "oldhaven-processing.example",
+    "industry": null,
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2026-05-22T18:45:39.006Z",
+    "hs_lastmodifieddate": "2026-11-18T16:36:06.121Z",
+    "hs_object_id": "7000408"
+   },
+   "createdAt": "2026-05-22T18:45:39.006Z",
+   "updatedAt": "2026-11-18T16:36:06.121Z",
+   "archived": false
+  },
+  {
+   "id": "7000413",
+   "properties": {
+    "name": "Valleyview Fabrication LLC",
+    "domain": "valleyview-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-10-25T20:01:46.659Z",
+    "hs_lastmodifieddate": "2026-10-05T14:59:01.354Z",
+    "hs_object_id": "7000413"
+   },
+   "createdAt": "2025-10-25T20:01:46.659Z",
+   "updatedAt": "2026-10-05T14:59:01.354Z",
+   "archived": false
+  },
+  {
+   "id": "7000415",
+   "properties": {
+    "name": "Silvermark Paper Mill Inc.",
+    "domain": "silvermark-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2024-10-09T20:37:08.407Z",
+    "hs_lastmodifieddate": "2026-11-15T22:18:05.400Z",
+    "hs_object_id": "7000415"
+   },
+   "createdAt": "2024-10-09T20:37:08.407Z",
+   "updatedAt": "2026-11-15T22:18:05.400Z",
+   "archived": false
+  },
+  {
+   "id": "7000422",
+   "properties": {
+    "name": "Harborview Processing Inc.",
+    "domain": "harborview-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-05-06T16:05:12.562Z",
+    "hs_lastmodifieddate": "2026-10-25T19:26:34.344Z",
+    "hs_object_id": "7000422"
+   },
+   "createdAt": "2025-05-06T16:05:12.562Z",
+   "updatedAt": "2026-10-25T19:26:34.344Z",
+   "archived": false
+  },
+  {
+   "id": "7000423",
+   "properties": {
+    "name": "Keystoneridge Brewing Corp.",
+    "domain": "keystoneridge-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2026-05-22T19:44:01.915Z",
+    "hs_lastmodifieddate": "2026-10-23T16:18:46.612Z",
+    "hs_object_id": "7000423"
+   },
+   "createdAt": "2026-05-22T19:44:01.915Z",
+   "updatedAt": "2026-10-23T16:18:46.612Z",
+   "archived": false
+  },
+  {
+   "id": "7000426",
+   "properties": {
+    "name": "Ironhaven Dairy LLC",
+    "domain": "ironhaven-dairy.example",
+    "industry": "DAIRY",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2025-09-19T21:36:22.555Z",
+    "hs_lastmodifieddate": "2026-11-29T16:40:34.685Z",
+    "hs_object_id": "7000426"
+   },
+   "createdAt": "2025-09-19T21:36:22.555Z",
+   "updatedAt": "2026-11-29T16:40:34.685Z",
+   "archived": false
+  },
+  {
+   "id": "7000431",
+   "properties": {
+    "name": "Cedarbrook Coatings Corp.",
+    "domain": "cedarbrook-coatings.example",
+    "industry": "CHEMICALS",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-06-18T14:08:01.770Z",
+    "hs_lastmodifieddate": "2026-11-22T20:39:29.735Z",
+    "hs_object_id": "7000431"
+   },
+   "createdAt": "2024-06-18T14:08:01.770Z",
+   "updatedAt": "2026-11-22T20:39:29.735Z",
+   "archived": false
+  },
+  {
+   "id": "7000439",
+   "properties": {
+    "name": "Pinemark Utilities Inc.",
+    "domain": "pinemark-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-02-04T21:54:14.231Z",
+    "hs_lastmodifieddate": "2026-10-04T17:59:19.972Z",
+    "hs_object_id": "7000439"
+   },
+   "createdAt": "2025-02-04T21:54:14.231Z",
+   "updatedAt": "2026-10-04T17:59:19.972Z",
+   "archived": false
+  },
+  {
+   "id": "7000441",
+   "properties": {
+    "name": "Ironstone Treatment",
+    "domain": "ironstone-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2024-09-10T13:22:35.713Z",
+    "hs_lastmodifieddate": "2026-10-03T13:30:19.702Z",
+    "hs_object_id": "7000441"
+   },
+   "createdAt": "2024-09-10T13:22:35.713Z",
+   "updatedAt": "2026-10-03T13:30:19.702Z",
+   "archived": false
+  },
+  {
+   "id": "7000442",
+   "properties": {
+    "name": "Libertybrook Brewing",
+    "domain": null,
+    "industry": "FOOD_BEVERAGES",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-12-18T15:27:07.020Z",
+    "hs_lastmodifieddate": "2026-11-03T14:38:34.003Z",
+    "hs_object_id": "7000442"
+   },
+   "createdAt": "2025-12-18T15:27:07.020Z",
+   "updatedAt": "2026-11-03T14:38:34.003Z",
+   "archived": false
+  },
+  {
+   "id": "7000449",
+   "properties": {
+    "name": "Prairiemark Foods",
+    "domain": "prairiemark-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2024-03-10T16:20:44.566Z",
+    "hs_lastmodifieddate": "2026-10-02T16:32:48.337Z",
+    "hs_object_id": "7000449"
+   },
+   "createdAt": "2024-03-10T16:20:44.566Z",
+   "updatedAt": "2026-10-02T16:32:48.337Z",
+   "archived": false
+  },
+  {
+   "id": "7000450",
+   "properties": {
+    "name": "Coppergate Processing LLC",
+    "domain": "coppergate-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-10-06T18:08:53.960Z",
+    "hs_lastmodifieddate": "2026-10-15T20:35:14.029Z",
+    "hs_object_id": "7000450"
+   },
+   "createdAt": "2024-10-06T18:08:53.960Z",
+   "updatedAt": "2026-10-15T20:35:14.029Z",
+   "archived": false
+  },
+  {
+   "id": "7000452",
+   "properties": {
+    "name": "Valleystone Paper Mill",
+    "domain": "valleystone-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": null,
+    "createdate": "2025-06-28T22:23:45.314Z",
+    "hs_lastmodifieddate": "2026-10-04T17:48:44.383Z",
+    "hs_object_id": "7000452"
+   },
+   "createdAt": "2025-06-28T22:23:45.314Z",
+   "updatedAt": "2026-10-04T17:48:44.383Z",
+   "archived": false
+  },
+  {
+   "id": "7000454",
+   "properties": {
+    "name": "Brightland Energy",
+    "domain": "brightland-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2026-02-01T19:24:09.295Z",
+    "hs_lastmodifieddate": "2026-10-25T22:25:35.011Z",
+    "hs_object_id": "7000454"
+   },
+   "createdAt": "2026-02-01T19:24:09.295Z",
+   "updatedAt": "2026-10-25T22:25:35.011Z",
+   "archived": false
+  },
+  {
+   "id": "7000459",
+   "properties": {
+    "name": "Valleyland Plastics",
+    "domain": "valleyland-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2026-04-04T21:50:08.905Z",
+    "hs_lastmodifieddate": "2026-10-26T20:57:56.887Z",
+    "hs_object_id": "7000459"
+   },
+   "createdAt": "2026-04-04T21:50:08.905Z",
+   "updatedAt": "2026-10-26T20:57:56.887Z",
+   "archived": false
+  },
+  {
+   "id": "7000464",
+   "properties": {
+    "name": "Stoneview Chemical",
+    "domain": "stoneview-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2024-04-15T13:39:31.469Z",
+    "hs_lastmodifieddate": "2026-11-08T16:36:19.828Z",
+    "hs_object_id": "7000464"
+   },
+   "createdAt": "2024-04-15T13:39:31.469Z",
+   "updatedAt": "2026-11-08T16:36:19.828Z",
+   "archived": false
+  },
+  {
+   "id": "7000465",
+   "properties": {
+    "name": "Oakstone Brewing",
+    "domain": "oakstone-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-07-30T19:53:33.153Z",
+    "hs_lastmodifieddate": "2026-11-15T19:31:09.557Z",
+    "hs_object_id": "7000465"
+   },
+   "createdAt": "2025-07-30T19:53:33.153Z",
+   "updatedAt": "2026-11-15T19:31:09.557Z",
+   "archived": false
+  },
+  {
+   "id": "7000466",
+   "properties": {
+    "name": "Rivergate Refining Co.",
+    "domain": "rivergate-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2025-05-15T17:57:42.931Z",
+    "hs_lastmodifieddate": "2026-11-08T19:05:22.883Z",
+    "hs_object_id": "7000466"
+   },
+   "createdAt": "2025-05-15T17:57:42.931Z",
+   "updatedAt": "2026-11-08T19:05:22.883Z",
+   "archived": false
+  },
+  {
+   "id": "7000473",
+   "properties": {
+    "name": "Oakhaven Processing",
+    "domain": "oakhaven-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": null,
+    "createdate": "2025-01-16T21:08:44.081Z",
+    "hs_lastmodifieddate": "2026-11-14T22:56:01.439Z",
+    "hs_object_id": "7000473"
+   },
+   "createdAt": "2025-01-16T21:08:44.081Z",
+   "updatedAt": "2026-11-14T22:56:01.439Z",
+   "archived": false
+  },
+  {
+   "id": "7000481",
+   "properties": {
+    "name": "Brightview Chemical Inc.",
+    "domain": "brightview-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-09-05T16:35:34.042Z",
+    "hs_lastmodifieddate": "2026-10-26T20:50:11.093Z",
+    "hs_object_id": "7000481"
+   },
+   "createdAt": "2024-09-05T16:35:34.042Z",
+   "updatedAt": "2026-10-26T20:50:11.093Z",
+   "archived": false
+  },
+  {
+   "id": "7000489",
+   "properties": {
+    "name": "Summitstone Energy",
+    "domain": "summitstone-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2024-04-15T20:57:48.160Z",
+    "hs_lastmodifieddate": "2026-10-23T20:02:30.281Z",
+    "hs_object_id": "7000489"
+   },
+   "createdAt": "2024-04-15T20:57:48.160Z",
+   "updatedAt": "2026-10-23T20:02:30.281Z",
+   "archived": false
+  },
+  {
+   "id": "7000493",
+   "properties": {
+    "name": "Summitland Brewing",
+    "domain": "summitland-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2024-12-26T13:33:54.191Z",
+    "hs_lastmodifieddate": "2026-11-05T19:41:09.520Z",
+    "hs_object_id": "7000493"
+   },
+   "createdAt": "2024-12-26T13:33:54.191Z",
+   "updatedAt": "2026-11-05T19:41:09.520Z",
+   "archived": false
+  },
+  {
+   "id": "7000499",
+   "properties": {
+    "name": "Stonefield Mining",
+    "domain": "stonefield-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2024-08-06T18:27:30.011Z",
+    "hs_lastmodifieddate": "2026-11-03T14:13:35.209Z",
+    "hs_object_id": "7000499"
+   },
+   "createdAt": "2024-08-06T18:27:30.011Z",
+   "updatedAt": "2026-11-03T14:13:35.209Z",
+   "archived": false
+  },
+  {
+   "id": "7000503",
+   "properties": {
+    "name": "Stonedale Refining",
+    "domain": "stonedale-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2025-11-06T18:11:26.968Z",
+    "hs_lastmodifieddate": "2026-10-18T16:18:55.953Z",
+    "hs_object_id": "7000503"
+   },
+   "createdAt": "2025-11-06T18:11:26.968Z",
+   "updatedAt": "2026-10-18T16:18:55.953Z",
+   "archived": false
+  },
+  {
+   "id": "7000507",
+   "properties": {
+    "name": "Northview Water Works",
+    "domain": "northview-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2026-04-01T21:42:18.959Z",
+    "hs_lastmodifieddate": "2026-10-11T22:43:35.100Z",
+    "hs_object_id": "7000507"
+   },
+   "createdAt": "2026-04-01T21:42:18.959Z",
+   "updatedAt": "2026-10-11T22:43:35.100Z",
+   "archived": false
+  },
+  {
+   "id": "7000510",
+   "properties": {
+    "name": "Mapleview Refining Corp.",
+    "domain": "mapleview-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": null,
+    "createdate": "2025-07-13T18:40:31.824Z",
+    "hs_lastmodifieddate": "2026-11-30T13:26:02.459Z",
+    "hs_object_id": "7000510"
+   },
+   "createdAt": "2025-07-13T18:40:31.824Z",
+   "updatedAt": "2026-11-30T13:26:02.459Z",
+   "archived": false
+  },
+  {
+   "id": "7000517",
+   "properties": {
+    "name": "Keystoneland Treatment Co.",
+    "domain": "keystoneland-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-07-08T22:59:23.865Z",
+    "hs_lastmodifieddate": "2026-10-12T13:15:09.533Z",
+    "hs_object_id": "7000517"
+   },
+   "createdAt": "2024-07-08T22:59:23.865Z",
+   "updatedAt": "2026-10-12T13:15:09.533Z",
+   "archived": false
+  },
+  {
+   "id": "7000519",
+   "properties": {
+    "name": "Copperview Refining Inc.",
+    "domain": "copperview-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-08-03T20:14:25.723Z",
+    "hs_lastmodifieddate": "2026-10-16T16:22:56.791Z",
+    "hs_object_id": "7000519"
+   },
+   "createdAt": "2025-08-03T20:14:25.723Z",
+   "updatedAt": "2026-10-16T16:22:56.791Z",
+   "archived": false
+  },
+  {
+   "id": "7000524",
+   "properties": {
+    "name": "Lakestone Paper Mill Inc.",
+    "domain": "lakestone-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-03-19T16:18:15.346Z",
+    "hs_lastmodifieddate": "2026-10-10T13:13:28.178Z",
+    "hs_object_id": "7000524"
+   },
+   "createdAt": "2024-03-19T16:18:15.346Z",
+   "updatedAt": "2026-10-10T13:13:28.178Z",
+   "archived": false
+  },
+  {
+   "id": "7000528",
+   "properties": {
+    "name": "Ironmark Fabrication",
+    "domain": "ironmark-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2024-09-15T20:17:51.250Z",
+    "hs_lastmodifieddate": "2026-11-01T20:54:42.018Z",
+    "hs_object_id": "7000528"
+   },
+   "createdAt": "2024-09-15T20:17:51.250Z",
+   "updatedAt": "2026-11-01T20:54:42.018Z",
+   "archived": false
+  },
+  {
+   "id": "7000537",
+   "properties": {
+    "name": "Greatfield Energy LLC",
+    "domain": "greatfield-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2026-03-22T17:05:03.779Z",
+    "hs_lastmodifieddate": "2026-11-07T16:24:42.102Z",
+    "hs_object_id": "7000537"
+   },
+   "createdAt": "2026-03-22T17:05:03.779Z",
+   "updatedAt": "2026-11-07T16:24:42.102Z",
+   "archived": false
+  },
+  {
+   "id": "7000543",
+   "properties": {
+    "name": "Mapledale Dairy Co.",
+    "domain": "mapledale-dairy.example",
+    "industry": "DAIRY",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2024-08-31T19:38:05.242Z",
+    "hs_lastmodifieddate": "2026-10-04T21:48:11.153Z",
+    "hs_object_id": "7000543"
+   },
+   "createdAt": "2024-08-31T19:38:05.242Z",
+   "updatedAt": "2026-10-04T21:48:11.153Z",
+   "archived": false
+  },
+  {
+   "id": "7000546",
+   "properties": {
+    "name": "Silverpoint Treatment Co.",
+    "domain": "silverpoint-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2024-05-05T19:57:56.449Z",
+    "hs_lastmodifieddate": "2026-11-21T20:17:00.773Z",
+    "hs_object_id": "7000546"
+   },
+   "createdAt": "2024-05-05T19:57:56.449Z",
+   "updatedAt": "2026-11-21T20:17:00.773Z",
+   "archived": false
+  },
+  {
+   "id": "7000553",
+   "properties": {
+    "name": "Summitpoint Energy",
+    "domain": "summitpoint-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2026-06-17T17:43:05.163Z",
+    "hs_lastmodifieddate": "2026-11-01T20:48:10.458Z",
+    "hs_object_id": "7000553"
+   },
+   "createdAt": "2026-06-17T17:43:05.163Z",
+   "updatedAt": "2026-11-01T20:48:10.458Z",
+   "archived": false
+  },
+  {
+   "id": "7000562",
+   "properties": {
+    "name": "Reddale Dairy",
+    "domain": "reddale-dairy.example",
+    "industry": "DAIRY",
+    "city": "Toledo",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2026-07-01T20:55:05.340Z",
+    "hs_lastmodifieddate": "2026-10-19T21:12:07.219Z",
+    "hs_object_id": "7000562"
+   },
+   "createdAt": "2026-07-01T20:55:05.340Z",
+   "updatedAt": "2026-10-19T21:12:07.219Z",
+   "archived": false
+  },
+  {
+   "id": "7000565",
+   "properties": {
+    "name": "Prairiestone Dairy Inc.",
+    "domain": "prairiestone-dairy.example",
+    "industry": "DAIRY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2025-07-01T16:58:24.866Z",
+    "hs_lastmodifieddate": "2026-11-26T18:10:15.599Z",
+    "hs_object_id": "7000565"
+   },
+   "createdAt": "2025-07-01T16:58:24.866Z",
+   "updatedAt": "2026-11-26T18:10:15.599Z",
+   "archived": false
+  },
+  {
+   "id": "7000567",
+   "properties": {
+    "name": "Clearfield Utilities Inc.",
+    "domain": "clearfield-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2026-03-19T18:42:40.043Z",
+    "hs_lastmodifieddate": "2026-10-28T16:33:23.528Z",
+    "hs_object_id": "7000567"
+   },
+   "createdAt": "2026-03-19T18:42:40.043Z",
+   "updatedAt": "2026-10-28T16:33:23.528Z",
+   "archived": false
+  },
+  {
+   "id": "7000569",
+   "properties": {
+    "name": "Silverfield Brewing Corp.",
+    "domain": "silverfield-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2024-06-04T21:37:16.758Z",
+    "hs_lastmodifieddate": "2026-10-14T14:47:59.314Z",
+    "hs_object_id": "7000569"
+   },
+   "createdAt": "2024-06-04T21:37:16.758Z",
+   "updatedAt": "2026-10-14T14:47:59.314Z",
+   "archived": false
+  },
+  {
+   "id": "7000578",
+   "properties": {
+    "name": "Oakview Plastics Inc.",
+    "domain": "oakview-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-02-22T14:56:42.621Z",
+    "hs_lastmodifieddate": "2026-11-04T21:27:41.370Z",
+    "hs_object_id": "7000578"
+   },
+   "createdAt": "2025-02-22T14:56:42.621Z",
+   "updatedAt": "2026-11-04T21:27:41.370Z",
+   "archived": false
+  },
+  {
+   "id": "7000584",
+   "properties": {
+    "name": "Northgate Foods Inc.",
+    "domain": "northgate-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-09-28T19:15:15.529Z",
+    "hs_lastmodifieddate": "2026-10-31T15:02:18.681Z",
+    "hs_object_id": "7000584"
+   },
+   "createdAt": "2025-09-28T19:15:15.529Z",
+   "updatedAt": "2026-10-31T15:02:18.681Z",
+   "archived": false
+  },
+  {
+   "id": "7000587",
+   "properties": {
+    "name": "Copperstone Chemical",
+    "domain": "copperstone-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-03-07T20:35:49.235Z",
+    "hs_lastmodifieddate": "2026-10-08T15:17:35.143Z",
+    "hs_object_id": "7000587"
+   },
+   "createdAt": "2025-03-07T20:35:49.235Z",
+   "updatedAt": "2026-10-08T15:17:35.143Z",
+   "archived": false
+  },
+  {
+   "id": "7000593",
+   "properties": {
+    "name": "Bluedale Chemical Corp.",
+    "domain": "bluedale-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-06-08T15:40:27.160Z",
+    "hs_lastmodifieddate": "2026-11-01T16:19:13.475Z",
+    "hs_object_id": "7000593"
+   },
+   "createdAt": "2025-06-08T15:40:27.160Z",
+   "updatedAt": "2026-11-01T16:19:13.475Z",
+   "archived": false
+  },
+  {
+   "id": "7000600",
+   "properties": {
+    "name": "Coppermark Water Works Inc.",
+    "domain": "coppermark-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2026-04-24T18:43:24.407Z",
+    "hs_lastmodifieddate": "2026-10-22T15:22:24.194Z",
+    "hs_object_id": "7000600"
+   },
+   "createdAt": "2026-04-24T18:43:24.407Z",
+   "updatedAt": "2026-10-22T15:22:24.194Z",
+   "archived": false
+  },
+  {
+   "id": "7000603",
+   "properties": {
+    "name": "Summitwood Coatings Inc.",
+    "domain": "summitwood-coatings.example",
+    "industry": "CHEMICALS",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2025-07-29T14:49:36.466Z",
+    "hs_lastmodifieddate": "2026-10-04T14:44:40.018Z",
+    "hs_object_id": "7000603"
+   },
+   "createdAt": "2025-07-29T14:49:36.466Z",
+   "updatedAt": "2026-10-04T14:44:40.018Z",
+   "archived": false
+  },
+  {
+   "id": "7000607",
+   "properties": {
+    "name": "Oakpoint Dairy Co.",
+    "domain": "oakpoint-dairy.example",
+    "industry": "DAIRY",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2026-04-04T16:27:31.638Z",
+    "hs_lastmodifieddate": "2026-10-20T21:17:21.860Z",
+    "hs_object_id": "7000607"
+   },
+   "createdAt": "2026-04-04T16:27:31.638Z",
+   "updatedAt": "2026-10-20T21:17:21.860Z",
+   "archived": false
+  },
+  {
+   "id": "7000614",
+   "properties": {
+    "name": "Riverdale Dairy Inc.",
+    "domain": "riverdale-dairy.example",
+    "industry": "DAIRY",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-02-28T13:28:56.992Z",
+    "hs_lastmodifieddate": "2026-11-03T15:54:39.123Z",
+    "hs_object_id": "7000614"
+   },
+   "createdAt": "2025-02-28T13:28:56.992Z",
+   "updatedAt": "2026-11-03T15:54:39.123Z",
+   "archived": false
+  },
+  {
+   "id": "7000620",
+   "properties": {
+    "name": "Greatdale Foods",
+    "domain": "greatdale-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2025-09-13T18:55:27.808Z",
+    "hs_lastmodifieddate": "2026-11-22T18:21:35.530Z",
+    "hs_object_id": "7000620"
+   },
+   "createdAt": "2025-09-13T18:55:27.808Z",
+   "updatedAt": "2026-11-22T18:21:35.530Z",
+   "archived": false
+  },
+  {
+   "id": "7000627",
+   "properties": {
+    "name": "Granitepoint Water Works",
+    "domain": "granitepoint-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2024-06-22T17:59:16.632Z",
+    "hs_lastmodifieddate": "2026-11-15T19:59:35.713Z",
+    "hs_object_id": "7000627"
+   },
+   "createdAt": "2024-06-22T17:59:16.632Z",
+   "updatedAt": "2026-11-15T19:59:35.713Z",
+   "archived": false
+  },
+  {
+   "id": "7000635",
+   "properties": {
+    "name": "Keystonestone Refining LLC",
+    "domain": "keystonestone-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-12-05T14:31:00.236Z",
+    "hs_lastmodifieddate": "2026-11-01T14:54:30.778Z",
+    "hs_object_id": "7000635"
+   },
+   "createdAt": "2025-12-05T14:31:00.236Z",
+   "updatedAt": "2026-11-01T14:54:30.778Z",
+   "archived": false
+  },
+  {
+   "id": "7000640",
+   "properties": {
+    "name": "Unionridge Paper Mill Corp.",
+    "domain": "unionridge-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2024-10-18T13:35:07.685Z",
+    "hs_lastmodifieddate": "2026-10-03T19:51:13.825Z",
+    "hs_object_id": "7000640"
+   },
+   "createdAt": "2024-10-18T13:35:07.685Z",
+   "updatedAt": "2026-10-03T19:51:13.825Z",
+   "archived": false
+  },
+  {
+   "id": "7000641",
+   "properties": {
+    "name": "Greatland Plastics Inc.",
+    "domain": "greatland-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-06-28T16:11:58.359Z",
+    "hs_lastmodifieddate": "2026-11-03T13:21:16.012Z",
+    "hs_object_id": "7000641"
+   },
+   "createdAt": "2025-06-28T16:11:58.359Z",
+   "updatedAt": "2026-11-03T13:21:16.012Z",
+   "archived": false
+  },
+  {
+   "id": "7000649",
+   "properties": {
+    "name": "Brightwood Paper Mill",
+    "domain": "brightwood-paper-mill.example",
+    "industry": null,
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2026-01-10T17:14:04.890Z",
+    "hs_lastmodifieddate": "2026-11-03T21:39:14.401Z",
+    "hs_object_id": "7000649"
+   },
+   "createdAt": "2026-01-10T17:14:04.890Z",
+   "updatedAt": "2026-11-03T21:39:14.401Z",
+   "archived": false
+  },
+  {
+   "id": "7000651",
+   "properties": {
+    "name": "Oakmark Treatment",
+    "domain": "oakmark-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2024-09-23T20:04:41.306Z",
+    "hs_lastmodifieddate": "2026-11-21T18:54:24.291Z",
+    "hs_object_id": "7000651"
+   },
+   "createdAt": "2024-09-23T20:04:41.306Z",
+   "updatedAt": "2026-11-21T18:54:24.291Z",
+   "archived": false
+  },
+  {
+   "id": "7000657",
+   "properties": {
+    "name": "Oldview Brewing Co.",
+    "domain": "oldview-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2025-05-03T17:47:05.122Z",
+    "hs_lastmodifieddate": "2026-10-12T13:29:39.762Z",
+    "hs_object_id": "7000657"
+   },
+   "createdAt": "2025-05-03T17:47:05.122Z",
+   "updatedAt": "2026-10-12T13:29:39.762Z",
+   "archived": false
+  },
+  {
+   "id": "7000660",
+   "properties": {
+    "name": "Riverwood Mining LLC",
+    "domain": "riverwood-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2024-06-12T16:17:35.150Z",
+    "hs_lastmodifieddate": "2026-10-15T20:31:27.716Z",
+    "hs_object_id": "7000660"
+   },
+   "createdAt": "2024-06-12T16:17:35.150Z",
+   "updatedAt": "2026-10-15T20:31:27.716Z",
+   "archived": false
+  },
+  {
+   "id": "7000663",
+   "properties": {
+    "name": "Oldstone Energy Inc.",
+    "domain": "oldstone-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2024-12-19T17:56:48.714Z",
+    "hs_lastmodifieddate": "2026-11-08T17:44:18.074Z",
+    "hs_object_id": "7000663"
+   },
+   "createdAt": "2024-12-19T17:56:48.714Z",
+   "updatedAt": "2026-11-08T17:44:18.074Z",
+   "archived": false
+  },
+  {
+   "id": "7000670",
+   "properties": {
+    "name": "Brightgate Chemical LLC",
+    "domain": "brightgate-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2026-07-23T19:02:38.053Z",
+    "hs_lastmodifieddate": "2026-10-08T21:48:07.794Z",
+    "hs_object_id": "7000670"
+   },
+   "createdAt": "2026-07-23T19:02:38.053Z",
+   "updatedAt": "2026-10-08T21:48:07.794Z",
+   "archived": false
+  },
+  {
+   "id": "7000679",
+   "properties": {
+    "name": "Unionhaven Foods",
+    "domain": "unionhaven-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2024-11-26T21:20:44.423Z",
+    "hs_lastmodifieddate": "2026-11-05T15:51:54.751Z",
+    "hs_object_id": "7000679"
+   },
+   "createdAt": "2024-11-26T21:20:44.423Z",
+   "updatedAt": "2026-11-05T15:51:54.751Z",
+   "archived": false
+  },
+  {
+   "id": "7000681",
+   "properties": {
+    "name": "Pioneerridge Treatment Inc.",
+    "domain": "pioneerridge-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2026-04-17T20:02:17.596Z",
+    "hs_lastmodifieddate": "2026-11-17T19:37:59.186Z",
+    "hs_object_id": "7000681"
+   },
+   "createdAt": "2026-04-17T20:02:17.596Z",
+   "updatedAt": "2026-11-17T19:37:59.186Z",
+   "archived": false
+  },
+  {
+   "id": "7000689",
+   "properties": {
+    "name": "Libertystone Brewing",
+    "domain": "libertystone-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-03-30T21:40:29.341Z",
+    "hs_lastmodifieddate": "2026-10-13T22:15:54.424Z",
+    "hs_object_id": "7000689"
+   },
+   "createdAt": "2024-03-30T21:40:29.341Z",
+   "updatedAt": "2026-10-13T22:15:54.424Z",
+   "archived": false
+  },
+  {
+   "id": "7000691",
+   "properties": {
+    "name": "Silverdale Foods LLC",
+    "domain": "silverdale-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2025-04-16T20:06:41.358Z",
+    "hs_lastmodifieddate": "2026-10-27T20:29:27.913Z",
+    "hs_object_id": "7000691"
+   },
+   "createdAt": "2025-04-16T20:06:41.358Z",
+   "updatedAt": "2026-10-27T20:29:27.913Z",
+   "archived": false
+  },
+  {
+   "id": "7000698",
+   "properties": {
+    "name": "Oakland Dairy Co.",
+    "domain": "oakland-dairy.example",
+    "industry": "DAIRY",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2024-08-04T18:15:37.895Z",
+    "hs_lastmodifieddate": "2026-11-30T15:19:51.305Z",
+    "hs_object_id": "7000698"
+   },
+   "createdAt": "2024-08-04T18:15:37.895Z",
+   "updatedAt": "2026-11-30T15:19:51.305Z",
+   "archived": false
+  },
+  {
+   "id": "7000702",
+   "properties": {
+    "name": "Pinefield Plastics",
+    "domain": "pinefield-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-10-07T17:19:14.658Z",
+    "hs_lastmodifieddate": "2026-10-02T13:46:30.270Z",
+    "hs_object_id": "7000702"
+   },
+   "createdAt": "2025-10-07T17:19:14.658Z",
+   "updatedAt": "2026-10-02T13:46:30.270Z",
+   "archived": false
+  },
+  {
+   "id": "7000707",
+   "properties": {
+    "name": "Uniongate Water Works LLC",
+    "domain": "uniongate-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2024-05-13T16:35:15.822Z",
+    "hs_lastmodifieddate": "2026-10-28T19:33:27.673Z",
+    "hs_object_id": "7000707"
+   },
+   "createdAt": "2024-05-13T16:35:15.822Z",
+   "updatedAt": "2026-10-28T19:33:27.673Z",
+   "archived": false
+  },
+  {
+   "id": "7000710",
+   "properties": {
+    "name": "Granitedale Brewing LLC",
+    "domain": "granitedale-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2025-09-19T20:50:30.844Z",
+    "hs_lastmodifieddate": "2026-11-11T18:51:35.479Z",
+    "hs_object_id": "7000710"
+   },
+   "createdAt": "2025-09-19T20:50:30.844Z",
+   "updatedAt": "2026-11-11T18:51:35.479Z",
+   "archived": false
+  },
+  {
+   "id": "7000713",
+   "properties": {
+    "name": "Unionmark Fabrication",
+    "domain": "unionmark-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2026-02-27T14:04:51.230Z",
+    "hs_lastmodifieddate": "2026-11-26T15:03:53.848Z",
+    "hs_object_id": "7000713"
+   },
+   "createdAt": "2026-02-27T14:04:51.230Z",
+   "updatedAt": "2026-11-26T15:03:53.848Z",
+   "archived": false
+  },
+  {
+   "id": "7000721",
+   "properties": {
+    "name": "Irondale Utilities Corp.",
+    "domain": "irondale-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2026-05-30T14:28:11.916Z",
+    "hs_lastmodifieddate": "2026-11-23T16:09:12.973Z",
+    "hs_object_id": "7000721"
+   },
+   "createdAt": "2026-05-30T14:28:11.916Z",
+   "updatedAt": "2026-11-23T16:09:12.973Z",
+   "archived": false
+  },
+  {
+   "id": "7000728",
+   "properties": {
+    "name": "Bluebrook Refining",
+    "domain": "bluebrook-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-05-13T13:36:01.523Z",
+    "hs_lastmodifieddate": "2026-11-28T19:59:28.627Z",
+    "hs_object_id": "7000728"
+   },
+   "createdAt": "2025-05-13T13:36:01.523Z",
+   "updatedAt": "2026-11-28T19:59:28.627Z",
+   "archived": false
+  },
+  {
+   "id": "7000736",
+   "properties": {
+    "name": "Oldfield Processing",
+    "domain": "oldfield-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2026-06-12T19:47:24.740Z",
+    "hs_lastmodifieddate": "2026-10-21T16:09:33.138Z",
+    "hs_object_id": "7000736"
+   },
+   "createdAt": "2026-06-12T19:47:24.740Z",
+   "updatedAt": "2026-10-21T16:09:33.138Z",
+   "archived": false
+  },
+  {
+   "id": "7000737",
+   "properties": {
+    "name": "Libertyland Utilities",
+    "domain": "libertyland-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2026-01-03T13:38:30.846Z",
+    "hs_lastmodifieddate": "2026-10-18T21:43:25.075Z",
+    "hs_object_id": "7000737"
+   },
+   "createdAt": "2026-01-03T13:38:30.846Z",
+   "updatedAt": "2026-10-18T21:43:25.075Z",
+   "archived": false
+  },
+  {
+   "id": "7000745",
+   "properties": {
+    "name": "Frontierfield Refining Corp.",
+    "domain": "frontierfield-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2025-08-05T22:06:36.701Z",
+    "hs_lastmodifieddate": "2026-11-01T15:35:08.598Z",
+    "hs_object_id": "7000745"
+   },
+   "createdAt": "2025-08-05T22:06:36.701Z",
+   "updatedAt": "2026-11-01T15:35:08.598Z",
+   "archived": false
+  },
+  {
+   "id": "7000746",
+   "properties": {
+    "name": "Clearwood Mining",
+    "domain": "clearwood-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-06-15T16:26:39.393Z",
+    "hs_lastmodifieddate": "2026-11-05T13:23:28.087Z",
+    "hs_object_id": "7000746"
+   },
+   "createdAt": "2025-06-15T16:26:39.393Z",
+   "updatedAt": "2026-11-05T13:23:28.087Z",
+   "archived": false
+  },
+  {
+   "id": "7000755",
+   "properties": {
+    "name": "Pioneermark Dairy Corp.",
+    "domain": "pioneermark-dairy.example",
+    "industry": "DAIRY",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2026-02-16T13:53:01.368Z",
+    "hs_lastmodifieddate": "2026-11-15T22:40:21.307Z",
+    "hs_object_id": "7000755"
+   },
+   "createdAt": "2026-02-16T13:53:01.368Z",
+   "updatedAt": "2026-11-15T22:40:21.307Z",
+   "archived": false
+  },
+  {
+   "id": "7000763",
+   "properties": {
+    "name": "Brightstone Plastics LLC",
+    "domain": "brightstone-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2025-12-13T15:11:06.438Z",
+    "hs_lastmodifieddate": "2026-11-23T14:33:59.420Z",
+    "hs_object_id": "7000763"
+   },
+   "createdAt": "2025-12-13T15:11:06.438Z",
+   "updatedAt": "2026-11-23T14:33:59.420Z",
+   "archived": false
+  },
+  {
+   "id": "7000770",
+   "properties": {
+    "name": "Harbordale Refining",
+    "domain": "harbordale-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2025-03-20T16:19:04.991Z",
+    "hs_lastmodifieddate": "2026-11-05T22:31:54.486Z",
+    "hs_object_id": "7000770"
+   },
+   "createdAt": "2025-03-20T16:19:04.991Z",
+   "updatedAt": "2026-11-05T22:31:54.486Z",
+   "archived": false
+  },
+  {
+   "id": "7000775",
+   "properties": {
+    "name": "Stonestone Treatment",
+    "domain": "stonestone-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2025-08-28T18:42:52.159Z",
+    "hs_lastmodifieddate": "2026-10-10T13:06:06.686Z",
+    "hs_object_id": "7000775"
+   },
+   "createdAt": "2025-08-28T18:42:52.159Z",
+   "updatedAt": "2026-10-10T13:06:06.686Z",
+   "archived": false
+  },
+  {
+   "id": "7000782",
+   "properties": {
+    "name": "Cedarhaven Chemical Corp.",
+    "domain": "cedarhaven-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-02-11T18:19:49.883Z",
+    "hs_lastmodifieddate": "2026-10-30T15:59:46.405Z",
+    "hs_object_id": "7000782"
+   },
+   "createdAt": "2025-02-11T18:19:49.883Z",
+   "updatedAt": "2026-10-30T15:59:46.405Z",
+   "archived": false
+  },
+  {
+   "id": "7000783",
+   "properties": {
+    "name": "Twinpoint Processing Inc.",
+    "domain": "twinpoint-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2025-10-17T14:52:43.217Z",
+    "hs_lastmodifieddate": "2026-11-14T15:48:08.902Z",
+    "hs_object_id": "7000783"
+   },
+   "createdAt": "2025-10-17T14:52:43.217Z",
+   "updatedAt": "2026-11-14T15:48:08.902Z",
+   "archived": false
+  },
+  {
+   "id": "7000790",
+   "properties": {
+    "name": "Pinepoint Foods",
+    "domain": "pinepoint-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Toledo",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2026-03-05T20:25:19.820Z",
+    "hs_lastmodifieddate": "2026-10-09T18:43:30.805Z",
+    "hs_object_id": "7000790"
+   },
+   "createdAt": "2026-03-05T20:25:19.820Z",
+   "updatedAt": "2026-10-09T18:43:30.805Z",
+   "archived": false
+  },
+  {
+   "id": "7000792",
+   "properties": {
+    "name": "Lakefield Foods",
+    "domain": "lakefield-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2024-05-23T17:18:53.182Z",
+    "hs_lastmodifieddate": "2026-10-04T19:06:35.755Z",
+    "hs_object_id": "7000792"
+   },
+   "createdAt": "2024-05-23T17:18:53.182Z",
+   "updatedAt": "2026-10-04T19:06:35.755Z",
+   "archived": false
+  },
+  {
+   "id": "7000799",
+   "properties": {
+    "name": "Maplefield Energy LLC",
+    "domain": "maplefield-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-09-11T19:46:13.732Z",
+    "hs_lastmodifieddate": "2026-10-23T16:28:02.118Z",
+    "hs_object_id": "7000799"
+   },
+   "createdAt": "2024-09-11T19:46:13.732Z",
+   "updatedAt": "2026-10-23T16:28:02.118Z",
+   "archived": false
+  },
+  {
+   "id": "7000803",
+   "properties": {
+    "name": "Prairieview Utilities Co.",
+    "domain": "prairieview-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Toledo",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2025-08-24T16:38:49.937Z",
+    "hs_lastmodifieddate": "2026-10-18T15:50:09.429Z",
+    "hs_object_id": "7000803"
+   },
+   "createdAt": "2025-08-24T16:38:49.937Z",
+   "updatedAt": "2026-10-18T15:50:09.429Z",
+   "archived": false
+  },
+  {
+   "id": "7000808",
+   "properties": {
+    "name": "Copperbrook Plastics LLC",
+    "domain": "copperbrook-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2025-05-31T15:14:53.645Z",
+    "hs_lastmodifieddate": "2026-10-25T13:40:32.626Z",
+    "hs_object_id": "7000808"
+   },
+   "createdAt": "2025-05-31T15:14:53.645Z",
+   "updatedAt": "2026-10-25T13:40:32.626Z",
+   "archived": false
+  },
+  {
+   "id": "7000811",
+   "properties": {
+    "name": "Prairieridge Paper Mill LLC",
+    "domain": "prairieridge-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2024-03-27T22:53:07.974Z",
+    "hs_lastmodifieddate": "2026-10-14T14:46:22.203Z",
+    "hs_object_id": "7000811"
+   },
+   "createdAt": "2024-03-27T22:53:07.974Z",
+   "updatedAt": "2026-10-14T14:46:22.203Z",
+   "archived": false
+  },
+  {
+   "id": "7000814",
+   "properties": {
+    "name": "Stoneridge Paper Mill",
+    "domain": "stoneridge-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Evansville",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-02-06T16:51:36.756Z",
+    "hs_lastmodifieddate": "2026-10-24T22:19:31.177Z",
+    "hs_object_id": "7000814"
+   },
+   "createdAt": "2025-02-06T16:51:36.756Z",
+   "updatedAt": "2026-10-24T22:19:31.177Z",
+   "archived": false
+  },
+  {
+   "id": "7000821",
+   "properties": {
+    "name": "Prairiewood Refining",
+    "domain": "prairiewood-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2025-11-10T16:43:36.244Z",
+    "hs_lastmodifieddate": "2026-10-29T16:48:34.293Z",
+    "hs_object_id": "7000821"
+   },
+   "createdAt": "2025-11-10T16:43:36.244Z",
+   "updatedAt": "2026-10-29T16:48:34.293Z",
+   "archived": false
+  },
+  {
+   "id": "7000825",
+   "properties": {
+    "name": "Riverpoint Fabrication",
+    "domain": "riverpoint-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-07-06T19:13:31.764Z",
+    "hs_lastmodifieddate": "2026-10-04T21:17:09.501Z",
+    "hs_object_id": "7000825"
+   },
+   "createdAt": "2024-07-06T19:13:31.764Z",
+   "updatedAt": "2026-10-04T21:17:09.501Z",
+   "archived": false
+  },
+  {
+   "id": "7000829",
+   "properties": {
+    "name": "Lakewood Chemical LLC",
+    "domain": "lakewood-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2024-09-08T16:22:20.213Z",
+    "hs_lastmodifieddate": "2026-10-24T14:44:54.088Z",
+    "hs_object_id": "7000829"
+   },
+   "createdAt": "2024-09-08T16:22:20.213Z",
+   "updatedAt": "2026-10-24T14:44:54.088Z",
+   "archived": false
+  },
+  {
+   "id": "7000831",
+   "properties": {
+    "name": "Highdale Plastics Co.",
+    "domain": "highdale-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2026-03-18T17:18:32.813Z",
+    "hs_lastmodifieddate": "2026-10-19T16:55:23.721Z",
+    "hs_object_id": "7000831"
+   },
+   "createdAt": "2026-03-18T17:18:32.813Z",
+   "updatedAt": "2026-10-19T16:55:23.721Z",
+   "archived": false
+  },
+  {
+   "id": "7000835",
+   "properties": {
+    "name": "Blueland Plastics Corp.",
+    "domain": "blueland-plastics.example",
+    "industry": "CHEMICALS",
+    "city": "Wheeling",
+    "state": "West Virginia",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2026-06-24T22:00:50.738Z",
+    "hs_lastmodifieddate": "2026-11-04T17:55:32.749Z",
+    "hs_object_id": "7000835"
+   },
+   "createdAt": "2026-06-24T22:00:50.738Z",
+   "updatedAt": "2026-11-04T17:55:32.749Z",
+   "archived": false
+  },
+  {
+   "id": "7000844",
+   "properties": {
+    "name": "Frontierridge Chemical",
+    "domain": "frontierridge-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-02-14T17:58:17.261Z",
+    "hs_lastmodifieddate": "2026-11-06T22:38:11.342Z",
+    "hs_object_id": "7000844"
+   },
+   "createdAt": "2025-02-14T17:58:17.261Z",
+   "updatedAt": "2026-11-06T22:38:11.342Z",
+   "archived": false
+  },
+  {
+   "id": "7000850",
+   "properties": {
+    "name": "Lakeland Energy Inc.",
+    "domain": "lakeland-energy.example",
+    "industry": null,
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2026-07-31T21:17:21.608Z",
+    "hs_lastmodifieddate": "2026-11-04T22:01:07.555Z",
+    "hs_object_id": "7000850"
+   },
+   "createdAt": "2026-07-31T21:17:21.608Z",
+   "updatedAt": "2026-11-04T22:01:07.555Z",
+   "archived": false
+  },
+  {
+   "id": "7000853",
+   "properties": {
+    "name": "Prairiegate Utilities",
+    "domain": "prairiegate-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2025-07-26T15:50:58.781Z",
+    "hs_lastmodifieddate": "2026-10-05T17:24:26.044Z",
+    "hs_object_id": "7000853"
+   },
+   "createdAt": "2025-07-26T15:50:58.781Z",
+   "updatedAt": "2026-10-05T17:24:26.044Z",
+   "archived": false
+  },
+  {
+   "id": "7000854",
+   "properties": {
+    "name": "Riverfield Energy Inc.",
+    "domain": "riverfield-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2026-03-25T21:28:30.459Z",
+    "hs_lastmodifieddate": "2026-10-10T14:47:13.715Z",
+    "hs_object_id": "7000854"
+   },
+   "createdAt": "2026-03-25T21:28:30.459Z",
+   "updatedAt": "2026-10-10T14:47:13.715Z",
+   "archived": false
+  },
+  {
+   "id": "7000857",
+   "properties": {
+    "name": "Frontiergate Treatment Corp.",
+    "domain": "frontiergate-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-04-10T16:02:53.891Z",
+    "hs_lastmodifieddate": "2026-10-19T20:00:45.171Z",
+    "hs_object_id": "7000857"
+   },
+   "createdAt": "2025-04-10T16:02:53.891Z",
+   "updatedAt": "2026-10-19T20:00:45.171Z",
+   "archived": false
+  },
+  {
+   "id": "7000858",
+   "properties": {
+    "name": "Granitebrook Dairy Corp.",
+    "domain": "granitebrook-dairy.example",
+    "industry": "DAIRY",
+    "city": "Rockford",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2026-03-24T15:49:34.453Z",
+    "hs_lastmodifieddate": "2026-10-26T14:48:26.680Z",
+    "hs_object_id": "7000858"
+   },
+   "createdAt": "2026-03-24T15:49:34.453Z",
+   "updatedAt": "2026-10-26T14:48:26.680Z",
+   "archived": false
+  },
+  {
+   "id": "7000859",
+   "properties": {
+    "name": "Copperland Mining LLC",
+    "domain": "copperland-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-05-27T22:57:52.038Z",
+    "hs_lastmodifieddate": "2026-10-14T21:51:29.223Z",
+    "hs_object_id": "7000859"
+   },
+   "createdAt": "2025-05-27T22:57:52.038Z",
+   "updatedAt": "2026-10-14T21:51:29.223Z",
+   "archived": false
+  },
+  {
+   "id": "7000867",
+   "properties": {
+    "name": "Libertypoint Refining",
+    "domain": "libertypoint-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-10-09T20:48:45.457Z",
+    "hs_lastmodifieddate": "2026-10-18T14:48:15.794Z",
+    "hs_object_id": "7000867"
+   },
+   "createdAt": "2025-10-09T20:48:45.457Z",
+   "updatedAt": "2026-10-18T14:48:15.794Z",
+   "archived": false
+  },
+  {
+   "id": "7000876",
+   "properties": {
+    "name": "Twinbrook Paper Mill LLC",
+    "domain": "twinbrook-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2025-07-17T17:43:22.582Z",
+    "hs_lastmodifieddate": "2026-11-10T14:43:59.752Z",
+    "hs_object_id": "7000876"
+   },
+   "createdAt": "2025-07-17T17:43:22.582Z",
+   "updatedAt": "2026-11-10T14:43:59.752Z",
+   "archived": false
+  },
+  {
+   "id": "7000880",
+   "properties": {
+    "name": "Lakedale Energy LLC",
+    "domain": "lakedale-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2025-11-04T18:12:05.324Z",
+    "hs_lastmodifieddate": "2026-10-21T14:31:56.891Z",
+    "hs_object_id": "7000880"
+   },
+   "createdAt": "2025-11-04T18:12:05.324Z",
+   "updatedAt": "2026-10-21T14:31:56.891Z",
+   "archived": false
+  },
+  {
+   "id": "7000881",
+   "properties": {
+    "name": "Summitmark Energy",
+    "domain": "summitmark-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2024-04-20T18:15:01.776Z",
+    "hs_lastmodifieddate": "2026-11-14T20:35:15.465Z",
+    "hs_object_id": "7000881"
+   },
+   "createdAt": "2024-04-20T18:15:01.776Z",
+   "updatedAt": "2026-11-14T20:35:15.465Z",
+   "archived": false
+  },
+  {
+   "id": "7000884",
+   "properties": {
+    "name": "Lakehaven Mining Corp.",
+    "domain": "lakehaven-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2025-03-26T22:06:34.220Z",
+    "hs_lastmodifieddate": "2026-10-12T19:09:07.539Z",
+    "hs_object_id": "7000884"
+   },
+   "createdAt": "2025-03-26T22:06:34.220Z",
+   "updatedAt": "2026-10-12T19:09:07.539Z",
+   "archived": false
+  },
+  {
+   "id": "7000885",
+   "properties": {
+    "name": "Silverwood Treatment",
+    "domain": "silverwood-treatment.example",
+    "industry": "ENVIRONMENTAL_SERVICES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2024-06-01T14:25:02.911Z",
+    "hs_lastmodifieddate": "2026-10-08T17:05:18.124Z",
+    "hs_object_id": "7000885"
+   },
+   "createdAt": "2024-06-01T14:25:02.911Z",
+   "updatedAt": "2026-10-08T17:05:18.124Z",
+   "archived": false
+  },
+  {
+   "id": "7000891",
+   "properties": {
+    "name": "Pioneerfield Processing Corp.",
+    "domain": "pioneerfield-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Toledo",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2024-08-25T15:10:42.947Z",
+    "hs_lastmodifieddate": "2026-11-04T21:05:25.690Z",
+    "hs_object_id": "7000891"
+   },
+   "createdAt": "2024-08-25T15:10:42.947Z",
+   "updatedAt": "2026-11-04T21:05:25.690Z",
+   "archived": false
+  },
+  {
+   "id": "7000894",
+   "properties": {
+    "name": "Eaglemark Dairy",
+    "domain": "eaglemark-dairy.example",
+    "industry": "DAIRY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2026-05-16T16:57:09.497Z",
+    "hs_lastmodifieddate": "2026-11-13T17:30:44.645Z",
+    "hs_object_id": "7000894"
+   },
+   "createdAt": "2026-05-16T16:57:09.497Z",
+   "updatedAt": "2026-11-13T17:30:44.645Z",
+   "archived": false
+  },
+  {
+   "id": "7000899",
+   "properties": {
+    "name": "Redgate Fabrication LLC",
+    "domain": "redgate-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-03-13T15:02:11.953Z",
+    "hs_lastmodifieddate": "2026-10-12T22:54:49.067Z",
+    "hs_object_id": "7000899"
+   },
+   "createdAt": "2025-03-13T15:02:11.953Z",
+   "updatedAt": "2026-10-12T22:54:49.067Z",
+   "archived": false
+  },
+  {
+   "id": "7000907",
+   "properties": {
+    "name": "Maplebrook Chemical LLC",
+    "domain": "maplebrook-chemical.example",
+    "industry": "CHEMICALS",
+    "city": "Dayton",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2025-12-06T19:34:40.880Z",
+    "hs_lastmodifieddate": "2026-11-04T22:19:34.765Z",
+    "hs_object_id": "7000907"
+   },
+   "createdAt": "2025-12-06T19:34:40.880Z",
+   "updatedAt": "2026-11-04T22:19:34.765Z",
+   "archived": false
+  },
+  {
+   "id": "7000916",
+   "properties": {
+    "name": "Summitview Energy LLC",
+    "domain": "summitview-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Toledo",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-07-13T17:23:50.847Z",
+    "hs_lastmodifieddate": "2026-11-12T13:11:56.057Z",
+    "hs_object_id": "7000916"
+   },
+   "createdAt": "2024-07-13T17:23:50.847Z",
+   "updatedAt": "2026-11-12T13:11:56.057Z",
+   "archived": false
+  },
+  {
+   "id": "7000919",
+   "properties": {
+    "name": "Frontierbrook Fabrication Co.",
+    "domain": "frontierbrook-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2025-12-15T22:00:01.312Z",
+    "hs_lastmodifieddate": "2026-10-05T21:03:08.909Z",
+    "hs_object_id": "7000919"
+   },
+   "createdAt": "2025-12-15T22:00:01.312Z",
+   "updatedAt": "2026-10-05T21:03:08.909Z",
+   "archived": false
+  },
+  {
+   "id": "7000923",
+   "properties": {
+    "name": "Lakegate Paper Mill Corp.",
+    "domain": "lakegate-paper-mill.example",
+    "industry": null,
+    "city": "Lansing",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2024-05-08T18:55:02.132Z",
+    "hs_lastmodifieddate": "2026-10-15T18:48:36.323Z",
+    "hs_object_id": "7000923"
+   },
+   "createdAt": "2024-05-08T18:55:02.132Z",
+   "updatedAt": "2026-10-15T18:48:36.323Z",
+   "archived": false
+  },
+  {
+   "id": "7000927",
+   "properties": {
+    "name": "Eaglegate Mining Inc.",
+    "domain": "eaglegate-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-02-18T19:00:22.374Z",
+    "hs_lastmodifieddate": "2026-10-06T15:57:45.570Z",
+    "hs_object_id": "7000927"
+   },
+   "createdAt": "2025-02-18T19:00:22.374Z",
+   "updatedAt": "2026-10-06T15:57:45.570Z",
+   "archived": false
+  },
+  {
+   "id": "7000929",
+   "properties": {
+    "name": "Harborpoint Brewing Corp.",
+    "domain": "harborpoint-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2024-07-31T19:28:25.514Z",
+    "hs_lastmodifieddate": "2026-10-07T14:48:24.408Z",
+    "hs_object_id": "7000929"
+   },
+   "createdAt": "2024-07-31T19:28:25.514Z",
+   "updatedAt": "2026-10-07T14:48:24.408Z",
+   "archived": false
+  },
+  {
+   "id": "7000935",
+   "properties": {
+    "name": "Clearpoint Coatings",
+    "domain": "clearpoint-coatings.example",
+    "industry": "CHEMICALS",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2025-05-29T16:04:41.519Z",
+    "hs_lastmodifieddate": "2026-11-12T22:03:07.315Z",
+    "hs_object_id": "7000935"
+   },
+   "createdAt": "2025-05-29T16:04:41.519Z",
+   "updatedAt": "2026-11-12T22:03:07.315Z",
+   "archived": false
+  },
+  {
+   "id": "7000937",
+   "properties": {
+    "name": "Graniteview Processing Corp.",
+    "domain": "graniteview-processing.example",
+    "industry": "MECHANICAL_OR_INDUSTRIAL_ENGINEERING",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234568",
+    "createdate": "2024-10-01T19:51:38.175Z",
+    "hs_lastmodifieddate": "2026-11-27T18:20:17.562Z",
+    "hs_object_id": "7000937"
+   },
+   "createdAt": "2024-10-01T19:51:38.175Z",
+   "updatedAt": "2026-11-27T18:20:17.562Z",
+   "archived": false
+  },
+  {
+   "id": "7000946",
+   "properties": {
+    "name": "Frontierstone Energy Co.",
+    "domain": "frontierstone-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234517",
+    "createdate": "2024-07-14T14:46:13.307Z",
+    "hs_lastmodifieddate": "2026-10-28T22:42:29.490Z",
+    "hs_object_id": "7000946"
+   },
+   "createdAt": "2024-07-14T14:46:13.307Z",
+   "updatedAt": "2026-10-28T22:42:29.490Z",
+   "archived": false
+  },
+  {
+   "id": "7000951",
+   "properties": {
+    "name": "Ironpoint Water Works",
+    "domain": "ironpoint-water-works.example",
+    "industry": "UTILITIES",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2025-09-25T19:31:52.084Z",
+    "hs_lastmodifieddate": "2026-11-19T16:42:28.314Z",
+    "hs_object_id": "7000951"
+   },
+   "createdAt": "2025-09-25T19:31:52.084Z",
+   "updatedAt": "2026-11-19T16:42:28.314Z",
+   "archived": false
+  },
+  {
+   "id": "7000960",
+   "properties": {
+    "name": "Granitestone Utilities",
+    "domain": "granitestone-utilities.example",
+    "industry": "UTILITIES",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234670",
+    "createdate": "2025-04-20T19:01:11.004Z",
+    "hs_lastmodifieddate": "2026-10-17T21:02:21.535Z",
+    "hs_object_id": "7000960"
+   },
+   "createdAt": "2025-04-20T19:01:11.004Z",
+   "updatedAt": "2026-10-17T21:02:21.535Z",
+   "archived": false
+  },
+  {
+   "id": "7000969",
+   "properties": {
+    "name": "Brighthaven Paper Mill",
+    "domain": "brighthaven-paper-mill.example",
+    "industry": "PAPER_FOREST_PRODUCTS",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-12-10T15:20:48.881Z",
+    "hs_lastmodifieddate": "2026-11-28T19:55:40.854Z",
+    "hs_object_id": "7000969"
+   },
+   "createdAt": "2025-12-10T15:20:48.881Z",
+   "updatedAt": "2026-11-28T19:55:40.854Z",
+   "archived": false
+  },
+  {
+   "id": "7000976",
+   "properties": {
+    "name": "Keystonedale Energy",
+    "domain": "keystonedale-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2026-07-23T17:52:09.436Z",
+    "hs_lastmodifieddate": "2026-10-03T15:31:25.776Z",
+    "hs_object_id": "7000976"
+   },
+   "createdAt": "2026-07-23T17:52:09.436Z",
+   "updatedAt": "2026-10-03T15:31:25.776Z",
+   "archived": false
+  },
+  {
+   "id": "7000984",
+   "properties": {
+    "name": "Keystonehaven Mining",
+    "domain": "keystonehaven-mining.example",
+    "industry": "MINING_METALS",
+    "city": "Youngstown",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234602",
+    "createdate": "2024-06-18T20:18:02.057Z",
+    "hs_lastmodifieddate": "2026-11-01T21:23:59.107Z",
+    "hs_object_id": "7000984"
+   },
+   "createdAt": "2024-06-18T20:18:02.057Z",
+   "updatedAt": "2026-11-01T21:23:59.107Z",
+   "archived": false
+  },
+  {
+   "id": "7000993",
+   "properties": {
+    "name": "Blueridge Refining",
+    "domain": "blueridge-refining.example",
+    "industry": "OIL_ENERGY",
+    "city": "Erie",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "lifecyclestage": "customer",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2024-06-01T22:05:42.504Z",
+    "hs_lastmodifieddate": "2026-10-22T17:54:20.763Z",
+    "hs_object_id": "7000993"
+   },
+   "createdAt": "2024-06-01T22:05:42.504Z",
+   "updatedAt": "2026-10-22T17:54:20.763Z",
+   "archived": false
+  },
+  {
+   "id": "7000999",
+   "properties": {
+    "name": "Harborwood Fabrication Corp.",
+    "domain": "harborwood-fabrication.example",
+    "industry": "MACHINERY",
+    "city": "Davenport",
+    "state": "Iowa",
+    "country": "United States",
+    "lifecyclestage": "opportunity",
+    "hubspot_owner_id": "81234500",
+    "createdate": "2025-09-13T17:00:44.868Z",
+    "hs_lastmodifieddate": "2026-11-22T14:18:48.654Z",
+    "hs_object_id": "7000999"
+   },
+   "createdAt": "2025-09-13T17:00:44.868Z",
+   "updatedAt": "2026-11-22T14:18:48.654Z",
+   "archived": false
+  },
+  {
+   "id": "7001006",
+   "properties": {
+    "name": "Copperview Refining",
+    "domain": "https://copperview-refining.example/",
+    "industry": "OIL_ENERGY",
+    "city": "Green Bay",
+    "state": "Wisconsin",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2026-09-06T21:33:35.189Z",
+    "hs_lastmodifieddate": "2026-10-20T21:52:13.482Z",
+    "hs_object_id": "7001006"
+   },
+   "createdAt": "2026-09-06T21:33:35.189Z",
+   "updatedAt": "2026-10-20T21:52:13.482Z",
+   "archived": false
+  },
+  {
+   "id": "7001012",
+   "properties": {
+    "name": "Prairiestone Dairy",
+    "domain": "www.prairiestone-dairy.example",
+    "industry": "DAIRY",
+    "city": "Peoria",
+    "state": "Illinois",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234551",
+    "createdate": "2026-10-08T13:11:38.793Z",
+    "hs_lastmodifieddate": "2026-11-18T17:18:48.557Z",
+    "hs_object_id": "7001012"
+   },
+   "createdAt": "2026-10-08T13:11:38.793Z",
+   "updatedAt": "2026-11-18T17:18:48.557Z",
+   "archived": false
+  },
+  {
+   "id": "7001017",
+   "properties": {
+    "name": "Greatland Plastics",
+    "domain": "GREATLAND-PLASTICS.EXAMPLE",
+    "industry": "CHEMICALS",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234619",
+    "createdate": "2026-10-31T13:05:37.656Z",
+    "hs_lastmodifieddate": "2026-11-30T20:01:11.036Z",
+    "hs_object_id": "7001017"
+   },
+   "createdAt": "2026-10-31T13:05:37.656Z",
+   "updatedAt": "2026-11-30T20:01:11.036Z",
+   "archived": false
+  },
+  {
+   "id": "7001023",
+   "properties": {
+    "name": "PIONEERPOINT WATER WORKS INC",
+    "domain": null,
+    "industry": "UTILITIES",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2026-10-14T20:59:38.919Z",
+    "hs_lastmodifieddate": "2026-11-12T19:55:05.751Z",
+    "hs_object_id": "7001023"
+   },
+   "createdAt": "2026-10-14T20:59:38.919Z",
+   "updatedAt": "2026-11-12T19:55:05.751Z",
+   "archived": false
+  },
+  {
+   "id": "7001028",
+   "properties": {
+    "name": "STONEFIELD MINING",
+    "domain": null,
+    "industry": "MINING_METALS",
+    "city": "Akron",
+    "state": "Ohio",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234534",
+    "createdate": "2026-10-01T16:12:09.300Z",
+    "hs_lastmodifieddate": "2026-11-06T18:52:26.186Z",
+    "hs_object_id": "7001028"
+   },
+   "createdAt": "2026-10-01T16:12:09.300Z",
+   "updatedAt": "2026-11-06T18:52:26.186Z",
+   "archived": false
+  },
+  {
+   "id": "7001029",
+   "properties": {
+    "name": "Olddale Brewing Corp.",
+    "domain": "olddale-brewing.example",
+    "industry": "FOOD_BEVERAGES",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234585",
+    "createdate": "2026-05-19T21:25:06.839Z",
+    "hs_lastmodifieddate": "2026-10-28T15:49:15.823Z",
+    "hs_object_id": "7001029"
+   },
+   "createdAt": "2026-05-19T21:25:06.839Z",
+   "updatedAt": "2026-10-28T15:49:15.823Z",
+   "archived": false
+  },
+  {
+   "id": "7001036",
+   "properties": {
+    "name": "Bluegate Foods",
+    "domain": "bluegate-foods.example",
+    "industry": "FOOD_PRODUCTION",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234636",
+    "createdate": "2026-05-15T15:59:39.081Z",
+    "hs_lastmodifieddate": "2026-11-12T22:23:04.647Z",
+    "hs_object_id": "7001036"
+   },
+   "createdAt": "2026-05-15T15:59:39.081Z",
+   "updatedAt": "2026-11-12T22:23:04.647Z",
+   "archived": false
+  },
+  {
+   "id": "7001040",
+   "properties": {
+    "name": "Uniondale Energy",
+    "domain": "uniondale-energy.example",
+    "industry": "OIL_ENERGY",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "country": "United States",
+    "lifecyclestage": "lead",
+    "hubspot_owner_id": "81234653",
+    "createdate": "2026-02-19T19:38:09.982Z",
+    "hs_lastmodifieddate": "2026-10-09T22:26:56.281Z",
+    "hs_object_id": "7001040"
+   },
+   "createdAt": "2026-02-19T19:38:09.982Z",
+   "updatedAt": "2026-10-09T22:26:56.281Z",
+   "archived": false
+  }
+ ]
+}
