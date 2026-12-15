@@ -161,7 +161,7 @@ tests/           rule-by-rule answer-key tests, paging, the live client, scoring
 output/          the sample report
 ```
 
-## What I'd add next
+## Next steps
 
 - **Write-back as tasks, not edits:** create a HubSpot task on each record for its owner, so cleanup lands in the queue of the person who can fix it.
 - **History:** keep each run's `summary.json` and chart the score over time, by owner and by check.
@@ -172,3 +172,7 @@ output/          the sample report
 ## About the data
 
 The generator models a small B2B portal: 521 contacts, 208 companies, 252 deals across a sales pipeline and a service-renewals pipeline, 12 owners of whom 2 have left. It first builds a consistent portal (every deal linked, lifecycle stages matching deal outcomes, owners aligned with their accounts), then plants 115 problems across all 23 checks. Names are random combinations of common words, and city names are real places used only for realism. Any resemblance to a real business is coincidence.
+
+---
+
+Part of the portfolio of Nicholas Kimber, systems analyst and Power BI developer: [project write-up](https://nicholas-bi.github.io/portfolio-site/projects/hubspot-audit.html) · [portfolio site](https://nicholas-bi.github.io/portfolio-site/).
