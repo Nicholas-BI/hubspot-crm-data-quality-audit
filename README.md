@@ -6,6 +6,10 @@ It runs against a mock HubSpot API built from local fixtures by default, so anyo
 
 **All data here is fictional.** "Ashgrove Pump & Valve" is a made-up seller of industrial pumps. Every company, person, owner and dollar figure is generated from a fixed random seed by [`generate/generate_fixtures.py`](generate/generate_fixtures.py), and company domains use the reserved `.example` top-level domain.
 
+![Scored HubSpot data-quality audit report](docs/images/hubspot-audit-report.png)
+
+*The scored audit report, with a fix for every finding.*
+
 ## The problem
 
 A CRM decays quietly. Nobody decides to let it happen; it's the sum of small gaps:
