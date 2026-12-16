@@ -1,5 +1,7 @@
 # HubSpot CRM data quality audit
 
+[![tests](https://github.com/Nicholas-BI/hubspot-crm-data-quality-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/Nicholas-BI/hubspot-crm-data-quality-audit/actions/workflows/ci.yml) **Python 3.12 · HubSpot API · no runtime dependencies** · [Project write-up](https://nicholas-bi.github.io/portfolio-site/projects/hubspot-audit.html) · Part of [Nicholas Kimber's portfolio](https://nicholas-bi.github.io/portfolio-site/)
+
 A read-only audit tool that pulls contacts, companies, deals, owners and pipelines from HubSpot, runs 23 data-quality checks, and writes a scored report with a fix for every problem it finds: an HTML page for people and CSV files for whoever does the cleanup.
 
 It runs against a mock HubSpot API built from local fixtures by default, so anyone can try it in a few seconds with no account. Give it a private app token and it audits a real portal with the same code. It never writes to HubSpot.
@@ -180,3 +182,7 @@ The generator models a small B2B portal: 521 contacts, 208 companies, 252 deals 
 ---
 
 Part of the portfolio of Nicholas Kimber, systems analyst and Power BI developer: [project write-up](https://nicholas-bi.github.io/portfolio-site/projects/hubspot-audit.html) · [portfolio site](https://nicholas-bi.github.io/portfolio-site/).
+
+## Author
+
+Built by Nicholas Kimber, systems analyst and Power BI developer. More projects and my resume are on my [portfolio site](https://nicholas-bi.github.io/portfolio-site/), and I'm on [LinkedIn](https://www.linkedin.com/in/nicholas-kimber-12b73a276).
