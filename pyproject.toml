@@ -2,6 +2,8 @@
 name = "hubspot-audit"
 version = "0.1.0"
 description = "Read-only data quality audit for a HubSpot CRM"
+license = { text = "MIT" }
+authors = [{ name = "Nicholas Kimber" }]
 requires-python = ">=3.10"
 dependencies = []
 
